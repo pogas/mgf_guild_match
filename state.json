@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "루넨",
-    "엘라임",
-    "굴러가는일상",
     "흑두부",
     "지지유아",
     "서포터즈",
@@ -62,15 +59,36 @@
     "쌉새",
     "미쳤냥"
   ],
-  "records": {},
-  "not_before": 1795874641.6295512,
+  "records": {
+    "루넨": {
+      "nickname": "루넨",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329703",
+      "position": 42827,
+      "retry_after": 0.0,
+      "attempted_at": 1795901739.2187195
+    },
+    "엘라임": {
+      "nickname": "엘라임",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329704",
+      "position": 42828,
+      "retry_after": 0.0,
+      "attempted_at": 1795901741.4478583
+    },
+    "굴러가는일상": {
+      "nickname": "굴러가는일상",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329705",
+      "position": 42829,
+      "retry_after": 0.0,
+      "attempted_at": 1795901743.9924521
+    }
+  },
+  "not_before": 1795902343.9924521,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1795901736.5092614,
-    "nicknames": [
-      "루넨",
-      "엘라임",
-      "굴러가는일상"
-    ]
-  }
+  "in_flight": null
 }
