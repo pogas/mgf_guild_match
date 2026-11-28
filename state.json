@@ -1,550 +1,76 @@
 {
   "version": 1,
-  "cycle_day": "2026-11-22",
-  "pending": [],
-  "records": {
-    "루넨": {
-      "nickname": "루넨",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328092",
-      "position": 41216,
-      "retry_after": 0.0,
-      "attempted_at": 1795311619.9689362
-    },
-    "엘라임": {
-      "nickname": "엘라임",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328093",
-      "position": 41217,
-      "retry_after": 0.0,
-      "attempted_at": 1795311622.3379936
-    },
-    "굴러가는일상": {
-      "nickname": "굴러가는일상",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328094",
-      "position": 41218,
-      "retry_after": 0.0,
-      "attempted_at": 1795311625.0897171
-    },
-    "대방어조아": {
-      "nickname": "대방어조아",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328188",
-      "position": 41312,
-      "retry_after": 0.0,
-      "attempted_at": 1795337629.0700006
-    },
-    "지지유아": {
-      "nickname": "지지유아",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328189",
-      "position": 41313,
-      "retry_after": 0.0,
-      "attempted_at": 1795337631.3703048
-    },
-    "흑두부": {
-      "nickname": "흑두부",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328190",
-      "position": 41314,
-      "retry_after": 0.0,
-      "attempted_at": 1795337633.611591
-    },
-    "서포터즈": {
-      "nickname": "서포터즈",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328290",
-      "position": 41414,
-      "retry_after": 0.0,
-      "attempted_at": 1795366545.8105981
-    },
-    "뻥뻥": {
-      "nickname": "뻥뻥",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328291",
-      "position": 41415,
-      "retry_after": 0.0,
-      "attempted_at": 1795366548.0579648
-    },
-    "KR#TAKIN9CP37": {
-      "nickname": "KR#TAKIN9CP37",
-      "status": "error",
-      "message": "HTTP 400: 사용할 수 없는 특수문자가 포함되어 있습니다",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1795366549.776112
-    },
-    "자유이용껀": {
-      "nickname": "자유이용껀",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328316",
-      "position": 41440,
-      "retry_after": 0.0,
-      "attempted_at": 1795386149.2362947
-    },
-    "불보독지": {
-      "nickname": "불보독지",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328317",
-      "position": 41441,
-      "retry_after": 0.0,
-      "attempted_at": 1795386151.3703399
-    },
-    "따띠뚜": {
-      "nickname": "따띠뚜",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328318",
-      "position": 41442,
-      "retry_after": 0.0,
-      "attempted_at": 1795386153.442447
-    },
-    "야가다": {
-      "nickname": "야가다",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328357",
-      "position": 41481,
-      "retry_after": 0.0,
-      "attempted_at": 1795402629.2854004
-    },
-    "뽀송히": {
-      "nickname": "뽀송히",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328358",
-      "position": 41482,
-      "retry_after": 0.0,
-      "attempted_at": 1795402631.3900025
-    },
-    "박준우2": {
-      "nickname": "박준우2",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328359",
-      "position": 41483,
-      "retry_after": 0.0,
-      "attempted_at": 1795402633.5661273
-    },
-    "비스밤": {
-      "nickname": "비스밤",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328510",
-      "position": 41634,
-      "retry_after": 0.0,
-      "attempted_at": 1795435954.649546
-    },
-    "정태준": {
-      "nickname": "정태준",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328511",
-      "position": 41635,
-      "retry_after": 0.0,
-      "attempted_at": 1795435957.4700963
-    },
-    "좀치는형님": {
-      "nickname": "좀치는형님",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328512",
-      "position": 41636,
-      "retry_after": 0.0,
-      "attempted_at": 1795435959.5935407
-    },
-    "킹왕짱": {
-      "nickname": "킹왕짱",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328613",
-      "position": 41737,
-      "retry_after": 0.0,
-      "attempted_at": 1795478403.6479883
-    },
-    "웅도환": {
-      "nickname": "웅도환",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328614",
-      "position": 41738,
-      "retry_after": 0.0,
-      "attempted_at": 1795478405.5404682
-    },
-    "호우기": {
-      "nickname": "호우기",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328615",
-      "position": 41739,
-      "retry_after": 0.0,
-      "attempted_at": 1795478407.5372763
-    },
-    "컨덱": {
-      "nickname": "컨덱",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328757",
-      "position": 41881,
-      "retry_after": 0.0,
-      "attempted_at": 1795513499.9811783
-    },
-    "솔인": {
-      "nickname": "솔인",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328758",
-      "position": 41882,
-      "retry_after": 0.0,
-      "attempted_at": 1795513502.8585675
-    },
-    "우후": {
-      "nickname": "우후",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328759",
-      "position": 41883,
-      "retry_after": 0.0,
-      "attempted_at": 1795513504.969043
-    },
-    "민들레꽃": {
-      "nickname": "민들레꽃",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328877",
-      "position": 42001,
-      "retry_after": 0.0,
-      "attempted_at": 1795551827.5928326
-    },
-    "팡대지": {
-      "nickname": "팡대지",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328878",
-      "position": 42002,
-      "retry_after": 0.0,
-      "attempted_at": 1795551829.738584
-    },
-    "데졍": {
-      "nickname": "데졍",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328879",
-      "position": 42003,
-      "retry_after": 0.0,
-      "attempted_at": 1795551831.896442
-    },
-    "버드텐": {
-      "nickname": "버드텐",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328934",
-      "position": 42058,
-      "retry_after": 0.0,
-      "attempted_at": 1795577994.0498824
-    },
-    "여눈": {
-      "nickname": "여눈",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328935",
-      "position": 42059,
-      "retry_after": 0.0,
-      "attempted_at": 1795577996.1234884
-    },
-    "아르미느": {
-      "nickname": "아르미느",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "328936",
-      "position": 42060,
-      "retry_after": 0.0,
-      "attempted_at": 1795577998.2109802
-    },
-    "돈스": {
-      "nickname": "돈스",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329056",
-      "position": 42180,
-      "retry_after": 0.0,
-      "attempted_at": 1795613727.7192922
-    },
-    "바위게조림": {
-      "nickname": "바위게조림",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329057",
-      "position": 42181,
-      "retry_after": 0.0,
-      "attempted_at": 1795613730.0948262
-    },
-    "말레이히어로": {
-      "nickname": "말레이히어로",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329058",
-      "position": 42182,
-      "retry_after": 0.0,
-      "attempted_at": 1795613732.8876944
-    },
-    "부엉이형": {
-      "nickname": "부엉이형",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329109",
-      "position": 42233,
-      "retry_after": 0.0,
-      "attempted_at": 1795646735.5330439
-    },
-    "국의": {
-      "nickname": "국의",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329110",
-      "position": 42234,
-      "retry_after": 0.0,
-      "attempted_at": 1795646738.260666
-    },
-    "꽃을든남자": {
-      "nickname": "꽃을든남자",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329111",
-      "position": 42235,
-      "retry_after": 0.0,
-      "attempted_at": 1795646740.9603472
-    },
-    "캣오랜턴": {
-      "nickname": "캣오랜턴",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329153",
-      "position": 42277,
-      "retry_after": 0.0,
-      "attempted_at": 1795667499.992403
-    },
-    "약어": {
-      "nickname": "약어",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329154",
-      "position": 42278,
-      "retry_after": 0.0,
-      "attempted_at": 1795667502.1801367
-    },
-    "걸음": {
-      "nickname": "걸음",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329155",
-      "position": 42279,
-      "retry_after": 0.0,
-      "attempted_at": 1795667504.5359957
-    },
-    "니달리신": {
-      "nickname": "니달리신",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329270",
-      "position": 42394,
-      "retry_after": 0.0,
-      "attempted_at": 1795703021.9385421
-    },
-    "잼포즈": {
-      "nickname": "잼포즈",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329271",
-      "position": 42395,
-      "retry_after": 0.0,
-      "attempted_at": 1795703023.8332505
-    },
-    "쾌감": {
-      "nickname": "쾌감",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329272",
-      "position": 42396,
-      "retry_after": 0.0,
-      "attempted_at": 1795703025.719465
-    },
-    "혜영": {
-      "nickname": "혜영",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329314",
-      "position": 42438,
-      "retry_after": 0.0,
-      "attempted_at": 1795734717.54196
-    },
-    "맴매": {
-      "nickname": "맴매",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329315",
-      "position": 42439,
-      "retry_after": 0.0,
-      "attempted_at": 1795734719.6229537
-    },
-    "할룽": {
-      "nickname": "할룽",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329316",
-      "position": 42440,
-      "retry_after": 0.0,
-      "attempted_at": 1795734721.7267208
-    },
-    "반가성": {
-      "nickname": "반가성",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329388",
-      "position": 42512,
-      "retry_after": 0.0,
-      "attempted_at": 1795755962.054223
-    },
-    "메키용": {
-      "nickname": "메키용",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329389",
-      "position": 42513,
-      "retry_after": 0.0,
-      "attempted_at": 1795755963.93763
-    },
-    "프리프리": {
-      "nickname": "프리프리",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329390",
-      "position": 42514,
-      "retry_after": 0.0,
-      "attempted_at": 1795755965.8351707
-    },
-    "니뚜": {
-      "nickname": "니뚜",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329513",
-      "position": 42637,
-      "retry_after": 0.0,
-      "attempted_at": 1795791589.171634
-    },
-    "망겜감별사": {
-      "nickname": "망겜감별사",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329514",
-      "position": 42638,
-      "retry_after": 0.0,
-      "attempted_at": 1795791591.66987
-    },
-    "세아수호지호": {
-      "nickname": "세아수호지호",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329515",
-      "position": 42639,
-      "retry_after": 0.0,
-      "attempted_at": 1795791593.8975375
-    },
-    "족제비": {
-      "nickname": "족제비",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329557",
-      "position": 42681,
-      "retry_after": 0.0,
-      "attempted_at": 1795821848.9995031
-    },
-    "호날두": {
-      "nickname": "호날두",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329558",
-      "position": 42682,
-      "retry_after": 0.0,
-      "attempted_at": 1795821851.8311176
-    },
-    "큐샤프": {
-      "nickname": "큐샤프",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329559",
-      "position": 42683,
-      "retry_after": 0.0,
-      "attempted_at": 1795821854.1846745
-    },
-    "아이스꾸임": {
-      "nickname": "아이스꾸임",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329594",
-      "position": 42718,
-      "retry_after": 0.0,
-      "attempted_at": 1795841572.9613495
-    },
-    "예원냥": {
-      "nickname": "예원냥",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329595",
-      "position": 42719,
-      "retry_after": 0.0,
-      "attempted_at": 1795841575.0580955
-    },
-    "오곤": {
-      "nickname": "오곤",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329596",
-      "position": 42720,
-      "retry_after": 0.0,
-      "attempted_at": 1795841577.1022995
-    },
-    "슬흥민": {
-      "nickname": "슬흥민",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329664",
-      "position": 42788,
-      "retry_after": 0.0,
-      "attempted_at": 1795874037.872197
-    },
-    "쌉새": {
-      "nickname": "쌉새",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329665",
-      "position": 42789,
-      "retry_after": 0.0,
-      "attempted_at": 1795874039.7582107
-    },
-    "미쳤냥": {
-      "nickname": "미쳤냥",
-      "status": "queued",
-      "message": "request enqueued (refresh not yet confirmed)",
-      "queue_id": "329666",
-      "position": 42790,
-      "retry_after": 0.0,
-      "attempted_at": 1795874041.6295512
-    }
-  },
+  "cycle_day": "2026-11-29",
+  "pending": [
+    "루넨",
+    "엘라임",
+    "굴러가는일상",
+    "흑두부",
+    "지지유아",
+    "서포터즈",
+    "뻥뻥",
+    "KR#TAKIN9CP37",
+    "따띠뚜",
+    "자유이용껀",
+    "불보독지",
+    "야가다",
+    "우후",
+    "비스밤",
+    "뽀송히",
+    "박준우2",
+    "민들레꽃",
+    "웅도환",
+    "호우기",
+    "좀치는형님",
+    "킹왕짱",
+    "정태준",
+    "솔인",
+    "컨덱",
+    "팡대지",
+    "버드텐",
+    "데졍",
+    "아르미느",
+    "여눈",
+    "돈스",
+    "바위게조림",
+    "말레이히어로",
+    "부엉이형",
+    "국의",
+    "꽃을든남자",
+    "캣오랜턴",
+    "걸음",
+    "약어",
+    "잼포즈",
+    "니달리신",
+    "쾌감",
+    "혜영",
+    "맴매",
+    "메키용",
+    "반가성",
+    "할룽",
+    "니뚜",
+    "프리프리",
+    "망겜감별사",
+    "세아수호지호",
+    "족제비",
+    "오곤",
+    "큐샤프",
+    "아이스꾸임",
+    "예원냥",
+    "호날두",
+    "슬흥민",
+    "쌉새",
+    "미쳤냥"
+  ],
+  "records": {},
   "not_before": 1795874641.6295512,
   "rate_limit_streak": 0,
-  "in_flight": null
+  "in_flight": {
+    "started_at": 1795901736.5092614,
+    "nicknames": [
+      "루넨",
+      "엘라임",
+      "굴러가는일상"
+    ]
+  }
 }
