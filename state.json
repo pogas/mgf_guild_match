@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "흑두부",
-    "지지유아",
-    "서포터즈",
     "뻥뻥",
     "KR#TAKIN9CP37",
     "따띠뚜",
@@ -86,16 +83,36 @@
       "position": 42829,
       "retry_after": 0.0,
       "attempted_at": 1795901743.9924521
+    },
+    "흑두부": {
+      "nickname": "흑두부",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329722",
+      "position": 42846,
+      "retry_after": 0.0,
+      "attempted_at": 1795919848.336015
+    },
+    "지지유아": {
+      "nickname": "지지유아",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329723",
+      "position": 42847,
+      "retry_after": 0.0,
+      "attempted_at": 1795919850.585794
+    },
+    "서포터즈": {
+      "nickname": "서포터즈",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329724",
+      "position": 42848,
+      "retry_after": 0.0,
+      "attempted_at": 1795919852.719352
     }
   },
-  "not_before": 1795902343.9924521,
+  "not_before": 1795920452.719352,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1795919845.910073,
-    "nicknames": [
-      "흑두부",
-      "지지유아",
-      "서포터즈"
-    ]
-  }
+  "in_flight": null
 }
