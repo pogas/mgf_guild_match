@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "자유이용껀",
-    "불보독지",
-    "야가다",
     "우후",
     "비스밤",
     "뽀송히",
@@ -133,16 +130,36 @@
       "position": 42920,
       "retry_after": 0.0,
       "attempted_at": 1795950224.7492003
+    },
+    "자유이용껀": {
+      "nickname": "자유이용껀",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329876",
+      "position": 43000,
+      "retry_after": 0.0,
+      "attempted_at": 1795979514.4943023
+    },
+    "불보독지": {
+      "nickname": "불보독지",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329877",
+      "position": 43001,
+      "retry_after": 0.0,
+      "attempted_at": 1795979516.760664
+    },
+    "야가다": {
+      "nickname": "야가다",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329878",
+      "position": 43002,
+      "retry_after": 0.0,
+      "attempted_at": 1795979519.1579154
     }
   },
-  "not_before": 1795950824.7492003,
+  "not_before": 1795980119.1579154,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1795979512.3352127,
-    "nicknames": [
-      "자유이용껀",
-      "불보독지",
-      "야가다"
-    ]
-  }
+  "in_flight": null
 }
