@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "우후",
-    "비스밤",
-    "뽀송히",
     "박준우2",
     "민들레꽃",
     "웅도환",
@@ -157,16 +154,36 @@
       "position": 43002,
       "retry_after": 0.0,
       "attempted_at": 1795979519.1579154
+    },
+    "우후": {
+      "nickname": "우후",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329900",
+      "position": 43024,
+      "retry_after": 0.0,
+      "attempted_at": 1796001891.1516962
+    },
+    "비스밤": {
+      "nickname": "비스밤",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329901",
+      "position": 43025,
+      "retry_after": 0.0,
+      "attempted_at": 1796001893.1938004
+    },
+    "뽀송히": {
+      "nickname": "뽀송히",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329902",
+      "position": 43026,
+      "retry_after": 0.0,
+      "attempted_at": 1796001895.4976354
     }
   },
-  "not_before": 1795980119.1579154,
+  "not_before": 1796002495.4976354,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796001889.046828,
-    "nicknames": [
-      "우후",
-      "비스밤",
-      "뽀송히"
-    ]
-  }
+  "in_flight": null
 }
