@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "박준우2",
-    "민들레꽃",
-    "웅도환",
     "호우기",
     "좀치는형님",
     "킹왕짱",
@@ -181,16 +178,36 @@
       "position": 43026,
       "retry_after": 0.0,
       "attempted_at": 1796001895.4976354
+    },
+    "박준우2": {
+      "nickname": "박준우2",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329997",
+      "position": 43121,
+      "retry_after": 0.0,
+      "attempted_at": 1796034240.0108523
+    },
+    "민들레꽃": {
+      "nickname": "민들레꽃",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329998",
+      "position": 43122,
+      "retry_after": 0.0,
+      "attempted_at": 1796034242.2321637
+    },
+    "웅도환": {
+      "nickname": "웅도환",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "329999",
+      "position": 43123,
+      "retry_after": 0.0,
+      "attempted_at": 1796034245.0851219
     }
   },
-  "not_before": 1796002495.4976354,
+  "not_before": 1796034845.0851219,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796034237.7846134,
-    "nicknames": [
-      "박준우2",
-      "민들레꽃",
-      "웅도환"
-    ]
-  }
+  "in_flight": null
 }
