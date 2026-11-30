@@ -1,10 +1,10 @@
 {
   "guild_seed_name": "셀린느",
   "report_mode": "tobeol",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-11-30",
   "rank_scope": "guild_public",
   "model_date": "2026-09-25T08:00:40.216086+00:00",
-  "source_fetched_at": "2026-11-29T20:48:21.297324+09:00",
+  "source_fetched_at": "2026-11-30T22:23:29.338254+09:00",
   "guilds": {
     "셀린느": {
       "guild_name": "셀린느",
@@ -21,12 +21,12 @@
           "rank": 1,
           "score": "18조 9,752억",
           "likes": "",
-          "combat_power_raw": 2459993725053519360,
+          "combat_power_raw": 2558179737142710784,
           "actual_score_value": 18975286258478,
-          "simulation_score_value": 14644944473937,
-          "simulation_score": "14조 6,449억",
+          "simulation_score_value": 14832453863283,
+          "simulation_score": "14조 8,324억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "바위게조림": {
           "nickname": "바위게조림",
@@ -40,175 +40,178 @@
           "simulation_score_value": 10584680255249,
           "simulation_score": "10조 5,846억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "꽃을든남자": {
-          "nickname": "꽃을든남자",
-          "job": "히어로",
-          "level": "Lv.124",
-          "rank": 3,
-          "score": "10조 553억",
-          "likes": "",
-          "combat_power_raw": 710135141632885376,
-          "actual_score_value": 10055311664660,
-          "simulation_score_value": 6817141589340,
-          "simulation_score": "6조 8,171억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "약어": {
-          "nickname": "약어",
-          "job": "히어로",
-          "level": "Lv.123",
-          "rank": 4,
-          "score": "8조 6,220억",
-          "likes": "",
-          "combat_power_raw": 598397720937340928,
-          "actual_score_value": 8622098484343,
-          "simulation_score_value": 5892006090643,
-          "simulation_score": "5조 8,920억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "부엉이형": {
-          "nickname": "부엉이형",
-          "job": "나이트로드",
-          "level": "Lv.123",
-          "rank": 5,
-          "score": "7조 3,036억",
-          "likes": "",
-          "combat_power_raw": 1027651684445974144,
-          "actual_score_value": 7303640204752,
-          "simulation_score_value": 7024387101436,
-          "simulation_score": "7조 243억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "걸음": {
-          "nickname": "걸음",
-          "job": "섀도어",
-          "level": "Lv.124",
-          "rank": 6,
-          "score": "6조 9,831억",
-          "likes": "",
-          "combat_power_raw": 627911752147904896,
-          "actual_score_value": 6983118625789,
-          "simulation_score_value": 6549824408179,
-          "simulation_score": "6조 5,498억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "잼포즈": {
-          "nickname": "잼포즈",
-          "job": "아크메이지(썬,콜)",
-          "level": "Lv.123",
-          "rank": 7,
-          "score": "6조 2,664억",
-          "likes": "",
-          "combat_power_raw": 519013387895419968,
-          "actual_score_value": 6266416511332,
-          "simulation_score_value": 5625614975596,
-          "simulation_score": "5조 6,256억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "말레이히어로": {
           "nickname": "말레이히어로",
           "job": "히어로",
           "level": "Lv.125",
-          "rank": 8,
-          "score": "5조 4,432억",
+          "rank": 3,
+          "score": "10조 8,382억",
           "likes": "",
           "combat_power_raw": 1147202812337534080,
-          "actual_score_value": 5443279594278,
+          "actual_score_value": 10838298539365,
           "simulation_score_value": 8719353888142,
           "simulation_score": "8조 7,193억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
-        "캣오랜턴": {
-          "nickname": "캣오랜턴",
-          "job": "나이트로드",
-          "level": "Lv.123",
-          "rank": 9,
-          "score": "4조 6,338억",
+        "꽃을든남자": {
+          "nickname": "꽃을든남자",
+          "job": "히어로",
+          "level": "Lv.124",
+          "rank": 4,
+          "score": "10조 553억",
           "likes": "",
-          "combat_power_raw": 708558729043067136,
-          "actual_score_value": 4633896730272,
-          "simulation_score_value": 6224707353712,
-          "simulation_score": "6조 2,247억",
+          "combat_power_raw": 722005607063196800,
+          "actual_score_value": 10055311664660,
+          "simulation_score_value": 6853977835220,
+          "simulation_score": "6조 8,539억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "니달리신": {
-          "nickname": "니달리신",
-          "job": "캡틴",
-          "level": "Lv.122",
-          "rank": 10,
-          "score": "4조 2,016억",
-          "likes": "",
-          "combat_power_raw": 507738262138712192,
-          "actual_score_value": 4201631452576,
-          "simulation_score_value": 5103870120728,
-          "simulation_score": "5조 1,038억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "국의": {
           "nickname": "국의",
           "job": "팔라딘",
           "level": "Lv.124",
-          "rank": 11,
-          "score": "4조 428억",
+          "rank": 5,
+          "score": "9조 4,745억",
           "likes": "",
-          "combat_power_raw": 842513260571915904,
-          "actual_score_value": 4042813270631,
-          "simulation_score_value": 7206664732172,
-          "simulation_score": "7조 2,066억",
+          "combat_power_raw": 1060544803724985088,
+          "actual_score_value": 9474553072782,
+          "simulation_score_value": 7766512809912,
+          "simulation_score": "7조 7,665억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
-        "메키용": {
-          "nickname": "메키용",
+        "약어": {
+          "nickname": "약어",
           "job": "히어로",
-          "level": "Lv.120",
-          "rank": 12,
-          "score": "3조 3,371억",
+          "level": "Lv.123",
+          "rank": 6,
+          "score": "8조 6,220억",
           "likes": "",
-          "combat_power_raw": 173275394743428672,
-          "actual_score_value": 3337199252552,
-          "simulation_score_value": 3004574574086,
-          "simulation_score": "3조 45억",
+          "combat_power_raw": 632585810500929536,
+          "actual_score_value": 8622098484343,
+          "simulation_score_value": 5999389117991,
+          "simulation_score": "5조 9,993억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "부엉이형": {
+          "nickname": "부엉이형",
+          "job": "나이트로드",
+          "level": "Lv.123",
+          "rank": 7,
+          "score": "7조 3,036억",
+          "likes": "",
+          "combat_power_raw": 1049111964444556160,
+          "actual_score_value": 7303640204752,
+          "simulation_score_value": 7071739531807,
+          "simulation_score": "7조 717억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "걸음": {
+          "nickname": "걸음",
+          "job": "섀도어",
+          "level": "Lv.124",
+          "rank": 8,
+          "score": "6조 9,831억",
+          "likes": "",
+          "combat_power_raw": 628864232627267328,
+          "actual_score_value": 6983118625789,
+          "simulation_score_value": 6553052495629,
+          "simulation_score": "6조 5,530억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "잼포즈": {
+          "nickname": "잼포즈",
+          "job": "아크메이지(썬,콜)",
+          "level": "Lv.123",
+          "rank": 9,
+          "score": "6조 4,968억",
+          "likes": "",
+          "combat_power_raw": 575156112468417088,
+          "actual_score_value": 6496889977464,
+          "simulation_score_value": 5816618445627,
+          "simulation_score": "5조 8,166억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "캣오랜턴": {
+          "nickname": "캣오랜턴",
+          "job": "나이트워커",
+          "level": "Lv.123",
+          "rank": 10,
+          "score": "4조 6,338억",
+          "likes": "",
+          "combat_power_raw": 747445117216335360,
+          "actual_score_value": 4633896730272,
+          "simulation_score_value": 6333762086772,
+          "simulation_score": "6조 3,337억",
+          "simulation_flags": [
+            "job_level_extrapolation",
+            "job_power_extrapolation"
+          ],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "니달리신": {
+          "nickname": "니달리신",
+          "job": "캡틴",
+          "level": "Lv.122",
+          "rank": 11,
+          "score": "4조 2,016억",
+          "likes": "",
+          "combat_power_raw": 524254837792126464,
+          "actual_score_value": 4201631452576,
+          "simulation_score_value": 5157259133112,
+          "simulation_score": "5조 1,572억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "맴매": {
           "nickname": "맴매",
           "job": "비숍",
           "level": "Lv.121",
-          "rank": 13,
-          "score": "3조 3,229억",
+          "rank": 12,
+          "score": "3조 3,525억",
           "likes": "",
-          "combat_power_raw": 182751405480409952,
-          "actual_score_value": 3322919280485,
-          "simulation_score_value": 3345565537576,
-          "simulation_score": "3조 3,455억",
+          "combat_power_raw": 184148120004655968,
+          "actual_score_value": 3352500122923,
+          "simulation_score_value": 3353856024292,
+          "simulation_score": "3조 3,538억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "메키용": {
+          "nickname": "메키용",
+          "job": "히어로",
+          "level": "Lv.120",
+          "rank": 13,
+          "score": "3조 3,371억",
+          "likes": "",
+          "combat_power_raw": 176200365763860320,
+          "actual_score_value": 3337199252552,
+          "simulation_score_value": 3020968770688,
+          "simulation_score": "3조 209억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "반가성": {
           "nickname": "반가성",
           "job": "비숍",
           "level": "Lv.121",
           "rank": 14,
-          "score": "3조 1,037억",
+          "score": "3조 2,800억",
           "likes": "",
-          "combat_power_raw": 160717825710240800,
-          "actual_score_value": 3103737532911,
-          "simulation_score_value": 3208718156292,
-          "simulation_score": "3조 2,087억",
+          "combat_power_raw": 162404990808606624,
+          "actual_score_value": 3280050547636,
+          "simulation_score_value": 3219629372964,
+          "simulation_score": "3조 2,196억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "족제비": {
           "nickname": "족제비",
@@ -217,12 +220,12 @@
           "rank": 15,
           "score": "3조 788억",
           "likes": "",
-          "combat_power_raw": 99602628017178592,
+          "combat_power_raw": 100432518983153056,
           "actual_score_value": 3078809735112,
-          "simulation_score_value": 2509655159131,
-          "simulation_score": "2조 5,096억",
+          "simulation_score_value": 2516433563166,
+          "simulation_score": "2조 5,164억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "혜영": {
           "nickname": "혜영",
@@ -231,12 +234,12 @@
           "rank": 16,
           "score": "3조 492억",
           "likes": "",
-          "combat_power_raw": 194634859443755392,
+          "combat_power_raw": 208345091406380640,
           "actual_score_value": 3049269679664,
-          "simulation_score_value": 3120282131129,
-          "simulation_score": "3조 1,202억",
+          "simulation_score_value": 3190096864198,
+          "simulation_score": "3조 1,900억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "쾌감": {
           "nickname": "쾌감",
@@ -250,7 +253,7 @@
           "simulation_score_value": 4031400145729,
           "simulation_score": "4조 314억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "할룽": {
           "nickname": "할룽",
@@ -259,40 +262,40 @@
           "rank": 18,
           "score": "2조 3,481억",
           "likes": "",
-          "combat_power_raw": 145470624915285728,
+          "combat_power_raw": 146784368934531488,
           "actual_score_value": 2348162450922,
-          "simulation_score_value": 3106415809544,
-          "simulation_score": "3조 1,064억",
+          "simulation_score_value": 3115507747091,
+          "simulation_score": "3조 1,155억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "니뚜": {
           "nickname": "니뚜",
           "job": "팔라딘",
-          "level": "Lv.120",
+          "level": "Lv.121",
           "rank": 19,
           "score": "2조 2,390억",
           "likes": "",
-          "combat_power_raw": 120553349332449456,
+          "combat_power_raw": 127671983989132912,
           "actual_score_value": 2239044808122,
-          "simulation_score_value": 2670332405590,
-          "simulation_score": "2조 6,703억",
+          "simulation_score_value": 2977382093224,
+          "simulation_score": "2조 9,773억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "오곤": {
           "nickname": "오곤",
           "job": "바이퍼",
           "level": "Lv.120",
           "rank": 20,
-          "score": "2조 507억",
+          "score": "2조 1,469억",
           "likes": "",
-          "combat_power_raw": 77294280872068992,
-          "actual_score_value": 2050707967514,
-          "simulation_score_value": 2311085117167,
-          "simulation_score": "2조 3,110억",
+          "combat_power_raw": 78438578408855024,
+          "actual_score_value": 2146924309419,
+          "simulation_score_value": 2322152134264,
+          "simulation_score": "2조 3,221억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "망겜감별사": {
           "nickname": "망겜감별사",
@@ -301,12 +304,12 @@
           "rank": 21,
           "score": "2조 205억",
           "likes": "",
-          "combat_power_raw": 104000514693831456,
+          "combat_power_raw": 106000435194472400,
           "actual_score_value": 2020517616008,
-          "simulation_score_value": 2545153251863,
-          "simulation_score": "2조 5,451억",
+          "simulation_score_value": 2560961149025,
+          "simulation_score": "2조 5,609억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "아이스꾸임": {
           "nickname": "아이스꾸임",
@@ -320,7 +323,7 @@
           "simulation_score_value": 2335674002237,
           "simulation_score": "2조 3,356억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "프리프리": {
           "nickname": "프리프리",
@@ -329,31 +332,31 @@
           "rank": 23,
           "score": "1조 9,064억",
           "likes": "",
-          "combat_power_raw": 117125088048439744,
+          "combat_power_raw": 118149614051941680,
           "actual_score_value": 1906429372701,
-          "simulation_score_value": 2645406265215,
-          "simulation_score": "2조 6,454억",
+          "simulation_score_value": 2652906383906,
+          "simulation_score": "2조 6,529억",
           "simulation_flags": [
             "job_level_extrapolation",
             "job_power_extrapolation"
           ],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "세아수호지호": {
           "nickname": "세아수호지호",
           "job": "",
-          "level": "Lv.120",
+          "level": "Lv.121",
           "rank": 24,
           "score": "1조 8,968억",
           "likes": "",
-          "combat_power_raw": 101510166392749152,
+          "combat_power_raw": 117329275763878640,
           "actual_score_value": 1896895130536,
-          "simulation_score_value": 2525179414657,
-          "simulation_score": "2조 5,251억",
+          "simulation_score_value": 2896729307670,
+          "simulation_score": "2조 8,967억",
           "simulation_flags": [
             "unknown_job_reference"
           ],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "미쳤냥": {
           "nickname": "미쳤냥",
@@ -362,46 +365,60 @@
           "rank": 25,
           "score": "1조 8,960억",
           "likes": "",
-          "combat_power_raw": 43391402670306592,
+          "combat_power_raw": 44167810733882104,
           "actual_score_value": 1896087133346,
-          "simulation_score_value": 1649506823136,
-          "simulation_score": "1조 6,495억",
+          "simulation_score_value": 1659043926997,
+          "simulation_score": "1조 6,590억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "예원냥": {
-          "nickname": "예원냥",
-          "job": "비숍",
-          "level": "Lv.120",
-          "rank": 26,
-          "score": "1조 7,589억",
-          "likes": "",
-          "combat_power_raw": 71775024951048704,
-          "actual_score_value": 1758913526519,
-          "simulation_score_value": 2256093283357,
-          "simulation_score": "2조 2,560억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "큐샤프": {
           "nickname": "큐샤프",
           "job": "캡틴",
           "level": "Lv.119",
-          "rank": 27,
-          "score": "1조 7,210억",
+          "rank": 26,
+          "score": "1조 8,079억",
           "likes": "",
           "combat_power_raw": 75606204239075600,
-          "actual_score_value": 1721087143838,
+          "actual_score_value": 1807994373455,
           "simulation_score_value": 1975816409477,
           "simulation_score": "1조 9,758억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "예원냥": {
+          "nickname": "예원냥",
+          "job": "비숍",
+          "level": "Lv.120",
+          "rank": 27,
+          "score": "1조 7,589억",
+          "likes": "",
+          "combat_power_raw": 74040107105642704,
+          "actual_score_value": 1758913526519,
+          "simulation_score_value": 2278995565067,
+          "simulation_score": "2조 2,789억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
+        },
+        "쌉새": {
+          "nickname": "쌉새",
+          "job": "팔라딘",
+          "level": "Lv.119",
+          "rank": 28,
+          "score": "1조 3,852억",
+          "likes": "",
+          "combat_power_raw": 64827658248250440,
+          "actual_score_value": 1385253252968,
+          "simulation_score_value": 1879458244854,
+          "simulation_score": "1조 8,794억",
+          "simulation_flags": [],
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "호날두": {
           "nickname": "호날두",
           "job": "나이트로드",
           "level": "Lv.119",
-          "rank": 28,
+          "rank": 29,
           "score": "1조 3,797억",
           "likes": "",
           "combat_power_raw": 66924381972633264,
@@ -409,21 +426,7 @@
           "simulation_score_value": 1899006697887,
           "simulation_score": "1조 8,990억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
-        },
-        "쌉새": {
-          "nickname": "쌉새",
-          "job": "팔라딘",
-          "level": "Lv.119",
-          "rank": 29,
-          "score": "1조 3,787억",
-          "likes": "",
-          "combat_power_raw": 57139742207480072,
-          "actual_score_value": 1378787860027,
-          "simulation_score_value": 1803896158457,
-          "simulation_score": "1조 8,038억",
-          "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         },
         "슬흥민": {
           "nickname": "슬흥민",
@@ -432,31 +435,31 @@
           "rank": 30,
           "score": "1조 3,749억",
           "likes": "",
-          "combat_power_raw": 64468752609288240,
+          "combat_power_raw": 67898208707576728,
           "actual_score_value": 1374995817299,
-          "simulation_score_value": 1876069443408,
-          "simulation_score": "1조 8,760억",
+          "simulation_score_value": 1907945587190,
+          "simulation_score": "1조 9,079억",
           "simulation_flags": [],
-          "source_fetched_at": "2026-11-29T20:48:21.297324+09:00"
+          "source_fetched_at": "2026-11-30T22:23:29.338254+09:00"
         }
       },
       "top10_keys": [
         "돈스",
         "바위게조림",
+        "말레이히어로",
         "꽃을든남자",
+        "국의",
         "약어",
         "부엉이형",
         "걸음",
         "잼포즈",
-        "말레이히어로",
-        "캣오랜턴",
-        "니달리신"
+        "캣오랜턴"
       ],
       "public_member_count": 30,
       "official_member_count": 30,
       "comparison_count": 30,
-      "actual_score_total": 133904073036792,
-      "simulation_score_total": 133213025775072
+      "actual_score_total": 145356788071788,
+      "simulation_score_total": 135482763452670
     }
   }
 }
