@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "호우기",
-    "좀치는형님",
-    "킹왕짱",
     "정태준",
     "솔인",
     "컨덱",
@@ -205,16 +202,36 @@
       "position": 43123,
       "retry_after": 0.0,
       "attempted_at": 1796034245.0851219
+    },
+    "호우기": {
+      "nickname": "호우기",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330109",
+      "position": 43233,
+      "retry_after": 0.0,
+      "attempted_at": 1796081659.4388282
+    },
+    "좀치는형님": {
+      "nickname": "좀치는형님",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330110",
+      "position": 43234,
+      "retry_after": 0.0,
+      "attempted_at": 1796081661.757722
+    },
+    "킹왕짱": {
+      "nickname": "킹왕짱",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330111",
+      "position": 43235,
+      "retry_after": 0.0,
+      "attempted_at": 1796081664.1111681
     }
   },
-  "not_before": 1796034845.0851219,
+  "not_before": 1796082264.1111681,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796081656.7366655,
-    "nicknames": [
-      "호우기",
-      "좀치는형님",
-      "킹왕짱"
-    ]
-  }
+  "in_flight": null
 }
