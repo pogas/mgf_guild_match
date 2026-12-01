@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "정태준",
-    "솔인",
-    "컨덱",
     "팡대지",
     "버드텐",
     "데졍",
@@ -229,16 +226,36 @@
       "position": 43235,
       "retry_after": 0.0,
       "attempted_at": 1796081664.1111681
+    },
+    "정태준": {
+      "nickname": "정태준",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330257",
+      "position": 43381,
+      "retry_after": 0.0,
+      "attempted_at": 1796127069.751268
+    },
+    "솔인": {
+      "nickname": "솔인",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330258",
+      "position": 43382,
+      "retry_after": 0.0,
+      "attempted_at": 1796127071.6632571
+    },
+    "컨덱": {
+      "nickname": "컨덱",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330259",
+      "position": 43383,
+      "retry_after": 0.0,
+      "attempted_at": 1796127073.5884662
     }
   },
-  "not_before": 1796082264.1111681,
+  "not_before": 1796127673.5884662,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796127066.09369,
-    "nicknames": [
-      "정태준",
-      "솔인",
-      "컨덱"
-    ]
-  }
+  "in_flight": null
 }
