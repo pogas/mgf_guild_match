@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "팡대지",
-    "버드텐",
-    "데졍",
     "아르미느",
     "돈스",
     "바위게조림",
@@ -255,16 +252,36 @@
       "position": 43383,
       "retry_after": 0.0,
       "attempted_at": 1796127073.5884662
+    },
+    "팡대지": {
+      "nickname": "팡대지",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330440",
+      "position": 43564,
+      "retry_after": 0.0,
+      "attempted_at": 1796209080.270457
+    },
+    "버드텐": {
+      "nickname": "버드텐",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330441",
+      "position": 43565,
+      "retry_after": 0.0,
+      "attempted_at": 1796209082.572528
+    },
+    "데졍": {
+      "nickname": "데졍",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330442",
+      "position": 43566,
+      "retry_after": 0.0,
+      "attempted_at": 1796209084.820227
     }
   },
-  "not_before": 1796127673.5884662,
+  "not_before": 1796209684.820227,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796209078.033361,
-    "nicknames": [
-      "팡대지",
-      "버드텐",
-      "데졍"
-    ]
-  }
+  "in_flight": null
 }
