@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "아르미느",
-    "돈스",
-    "바위게조림",
     "말레이히어로",
     "부엉이형",
     "국의",
@@ -277,16 +274,36 @@
       "position": 43566,
       "retry_after": 0.0,
       "attempted_at": 1796209084.820227
+    },
+    "아르미느": {
+      "nickname": "아르미느",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330685",
+      "position": 43809,
+      "retry_after": 0.0,
+      "attempted_at": 1796303881.9707377
+    },
+    "돈스": {
+      "nickname": "돈스",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330686",
+      "position": 43810,
+      "retry_after": 0.0,
+      "attempted_at": 1796303884.4844193
+    },
+    "바위게조림": {
+      "nickname": "바위게조림",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330687",
+      "position": 43811,
+      "retry_after": 0.0,
+      "attempted_at": 1796303886.6817672
     }
   },
-  "not_before": 1796209684.820227,
+  "not_before": 1796304486.6817672,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796303879.209862,
-    "nicknames": [
-      "아르미느",
-      "돈스",
-      "바위게조림"
-    ]
-  }
+  "in_flight": null
 }
