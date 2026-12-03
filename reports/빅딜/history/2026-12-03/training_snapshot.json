@@ -1,0 +1,1907 @@
+{
+  "guild_seed_name": "빅딜",
+  "report_mode": "training",
+  "snapshot_date": "2026-12-03",
+  "guilds": {
+    "새마을회": {
+      "guild_name": "새마을회",
+      "guild_power_value": 39051956104160,
+      "member_count": 29,
+      "listed_member_count": 29,
+      "member_count_gap": 0,
+      "avg_level": 113.9,
+      "global_rank": "456",
+      "server_rank": "4위",
+      "simulation_rank": 3,
+      "simulation_score": 460968224,
+      "members": {
+        "탷이": {
+          "nickname": "탷이",
+          "job_name": "캡틴",
+          "level": 118,
+          "combat_power": "10경 2238조 1143억 5437만",
+          "combat_power_value": 10223811435437,
+          "rank_in_guild": 1
+        },
+        "군각": {
+          "nickname": "군각",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "4경 4247조 4562억 8668만",
+          "combat_power_value": 4424745628668,
+          "rank_in_guild": 2
+        },
+        "콩콩XD": {
+          "nickname": "콩콩XD",
+          "job_name": "보우마스터",
+          "level": 117,
+          "combat_power": "3경 9063조 6125억 9846만",
+          "combat_power_value": 3906361259846,
+          "rank_in_guild": 3
+        },
+        "디디w": {
+          "nickname": "디디w",
+          "job_name": "다크나이트",
+          "level": 118,
+          "combat_power": "3경 3629조 7792억 3918만",
+          "combat_power_value": 3362977923918,
+          "rank_in_guild": 4
+        },
+        "야도랸": {
+          "nickname": "야도랸",
+          "job_name": "",
+          "level": 115,
+          "combat_power": "2경 5365조 3259억 6996만",
+          "combat_power_value": 2536532596996,
+          "rank_in_guild": 5
+        },
+        "둔둔까": {
+          "nickname": "둔둔까",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "1경 7977조 3004억 1215만",
+          "combat_power_value": 1797730041215,
+          "rank_in_guild": 6
+        },
+        "츄발": {
+          "nickname": "츄발",
+          "job_name": "바이퍼",
+          "level": 116,
+          "combat_power": "1경 6026조 2984억 4779만",
+          "combat_power_value": 1602629844779,
+          "rank_in_guild": 7
+        },
+        "베네치안": {
+          "nickname": "베네치안",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "1경 3041조 4989억 5680만",
+          "combat_power_value": 1304149895680,
+          "rank_in_guild": 8
+        },
+        "밀키S0": {
+          "nickname": "밀키S0",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "1경 970조 9005억 2560만",
+          "combat_power_value": 1097090052560,
+          "rank_in_guild": 9
+        },
+        "예봉e": {
+          "nickname": "예봉e",
+          "job_name": "캡틴",
+          "level": 114,
+          "combat_power": "1경 853조 4985억 5446만",
+          "combat_power_value": 1085349855446,
+          "rank_in_guild": 10
+        },
+        "아에올리스": {
+          "nickname": "아에올리스",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "8647조 7952억 3389만",
+          "combat_power_value": 864779523389,
+          "rank_in_guild": 11
+        },
+        "미치다요": {
+          "nickname": "미치다요",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "7691조 8901억 1535만",
+          "combat_power_value": 769189011535,
+          "rank_in_guild": 12
+        },
+        "말아피는담배": {
+          "nickname": "말아피는담배",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "7688조 3051억 7223만",
+          "combat_power_value": 768830517223,
+          "rank_in_guild": 13
+        },
+        "하늘색재우": {
+          "nickname": "하늘색재우",
+          "job_name": "바이퍼",
+          "level": 115,
+          "combat_power": "7400조 6233억 5611만",
+          "combat_power_value": 740062335611,
+          "rank_in_guild": 14
+        },
+        "주휭": {
+          "nickname": "주휭",
+          "job_name": "섀도어",
+          "level": 116,
+          "combat_power": "7047조 3218억 9353만",
+          "combat_power_value": 704732189353,
+          "rank_in_guild": 15
+        },
+        "환협지": {
+          "nickname": "환협지",
+          "job_name": "보우마스터",
+          "level": 113,
+          "combat_power": "6785조 6352억 9414만",
+          "combat_power_value": 678563529414,
+          "rank_in_guild": 16
+        },
+        "소서로": {
+          "nickname": "소서로",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "4687조 6031억 4249만",
+          "combat_power_value": 468760314249,
+          "rank_in_guild": 17
+        },
+        "푼판티": {
+          "nickname": "푼판티",
+          "job_name": "팔라딘",
+          "level": 114,
+          "combat_power": "4666조 3069억 3528만",
+          "combat_power_value": 466630693528,
+          "rank_in_guild": 18
+        },
+        "이쏘맹": {
+          "nickname": "이쏘맹",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "3728조 7439억 8678만",
+          "combat_power_value": 372874398678,
+          "rank_in_guild": 19
+        },
+        "왕적도": {
+          "nickname": "왕적도",
+          "job_name": "나이트로드",
+          "level": 113,
+          "combat_power": "3363조 5598억 1858만",
+          "combat_power_value": 336355981858,
+          "rank_in_guild": 20
+        },
+        "캡틴스패로우": {
+          "nickname": "캡틴스패로우",
+          "job_name": "캡틴",
+          "level": 112,
+          "combat_power": "3053조 5812억 6625만",
+          "combat_power_value": 305358126625,
+          "rank_in_guild": 21
+        },
+        "세진콩": {
+          "nickname": "세진콩",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "2601조 8583억 2992만",
+          "combat_power_value": 260185832992,
+          "rank_in_guild": 22
+        },
+        "둥둥s2": {
+          "nickname": "둥둥s2",
+          "job_name": "비숍",
+          "level": 111,
+          "combat_power": "2236조 6562억 147만",
+          "combat_power_value": 223665620147,
+          "rank_in_guild": 23
+        },
+        "단무지공쥬": {
+          "nickname": "단무지공쥬",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2079조 3971억 3869만",
+          "combat_power_value": 207939713869,
+          "rank_in_guild": 24
+        },
+        "순천조례": {
+          "nickname": "순천조례",
+          "job_name": "바이퍼",
+          "level": 112,
+          "combat_power": "1409조 772억 6343만",
+          "combat_power_value": 140907726343,
+          "rank_in_guild": 25
+        },
+        "프리드웬": {
+          "nickname": "프리드웬",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "1309조 2746억 9541만",
+          "combat_power_value": 130927469541,
+          "rank_in_guild": 26
+        },
+        "응엉": {
+          "nickname": "응엉",
+          "job_name": "비숍",
+          "level": 110,
+          "combat_power": "1165조 727억 1819만",
+          "combat_power_value": 116507271819,
+          "rank_in_guild": 27
+        },
+        "바이까": {
+          "nickname": "바이까",
+          "job_name": "바이퍼",
+          "level": 110,
+          "combat_power": "848조 3435억 8499만",
+          "combat_power_value": 84834358499,
+          "rank_in_guild": 28
+        },
+        "꺼발씨": {
+          "nickname": "꺼발씨",
+          "job_name": "바이퍼",
+          "level": 111,
+          "combat_power": "694조 7295억 4928만",
+          "combat_power_value": 69472954928,
+          "rank_in_guild": 29
+        }
+      },
+      "top10_keys": [
+        "탷이",
+        "군각",
+        "콩콩XD",
+        "디디w",
+        "야도랸",
+        "둔둔까",
+        "츄발",
+        "베네치안",
+        "밀키S0",
+        "예봉e"
+      ],
+      "job_counts": {
+        "캡틴": 3,
+        "비숍": 11,
+        "보우마스터": 2,
+        "다크나이트": 1,
+        "미확인": 1,
+        "바이퍼": 7,
+        "나이트로드": 2,
+        "섀도어": 1,
+        "팔라딘": 1
+      }
+    },
+    "빅딜": {
+      "guild_name": "빅딜",
+      "guild_power_value": 35269860379582,
+      "member_count": 30,
+      "listed_member_count": 30,
+      "member_count_gap": 0,
+      "avg_level": 114.4,
+      "global_rank": "476",
+      "server_rank": "37위",
+      "simulation_rank": 1,
+      "simulation_score": 468690556,
+      "members": {
+        "루넨": {
+          "nickname": "루넨",
+          "job_name": "",
+          "level": 120,
+          "combat_power": "7경 8852조 520억 6605만",
+          "combat_power_value": 7885205206605,
+          "rank_in_guild": 1
+        },
+        "엘라임": {
+          "nickname": "엘라임",
+          "job_name": "히어로",
+          "level": 116,
+          "combat_power": "4경 8479조 2132억 2281만",
+          "combat_power_value": 4847921322281,
+          "rank_in_guild": 2
+        },
+        "굴러가는일상": {
+          "nickname": "굴러가는일상",
+          "job_name": "비숍",
+          "level": 118,
+          "combat_power": "3경 7043조 6451억 8903만",
+          "combat_power_value": 3704364518903,
+          "rank_in_guild": 3
+        },
+        "지지유아": {
+          "nickname": "지지유아",
+          "job_name": "섀도어",
+          "level": 116,
+          "combat_power": "2경 225조 914억 7402만",
+          "combat_power_value": 2022509147402,
+          "rank_in_guild": 4
+        },
+        "흑두부": {
+          "nickname": "흑두부",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 7891조 2198억 9101만",
+          "combat_power_value": 1789121989101,
+          "rank_in_guild": 5
+        },
+        "서포터즈": {
+          "nickname": "서포터즈",
+          "job_name": "나이트로드",
+          "level": 116,
+          "combat_power": "1경 4402조 8868억 8461만",
+          "combat_power_value": 1440288688461,
+          "rank_in_guild": 6
+        },
+        "뻥뻥": {
+          "nickname": "뻥뻥",
+          "job_name": "보우마스터",
+          "level": 115,
+          "combat_power": "1경 2036조 9737억 288만",
+          "combat_power_value": 1203697370288,
+          "rank_in_guild": 7
+        },
+        "KR#TAKIN9CP37": {
+          "nickname": "KR#TAKIN9CP37",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "9501조 4534억 7984만",
+          "combat_power_value": 950145347984,
+          "rank_in_guild": 8
+        },
+        "자유이용껀": {
+          "nickname": "자유이용껀",
+          "job_name": "섀도어",
+          "level": 115,
+          "combat_power": "8911조 4018억 5860만",
+          "combat_power_value": 891140185860,
+          "rank_in_guild": 9
+        },
+        "불보독지": {
+          "nickname": "불보독지",
+          "job_name": "아크메이지(불,독)",
+          "level": 115,
+          "combat_power": "8800조 3691억 6193만",
+          "combat_power_value": 880036916193,
+          "rank_in_guild": 10
+        },
+        "따띠뚜": {
+          "nickname": "따띠뚜",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 115,
+          "combat_power": "8411조 550억 1836만",
+          "combat_power_value": 841105501836,
+          "rank_in_guild": 11
+        },
+        "웅도환": {
+          "nickname": "웅도환",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "6417조 1364억 3023만",
+          "combat_power_value": 641713643023,
+          "rank_in_guild": 12
+        },
+        "야가다": {
+          "nickname": "야가다",
+          "job_name": "보우마스터",
+          "level": 116,
+          "combat_power": "6414조 9557억 9577만",
+          "combat_power_value": 641495579577,
+          "rank_in_guild": 13
+        },
+        "박준우2": {
+          "nickname": "박준우2",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "6289조 8737억 3292만",
+          "combat_power_value": 628987373292,
+          "rank_in_guild": 14
+        },
+        "우후": {
+          "nickname": "우후",
+          "job_name": "히어로",
+          "level": 113,
+          "combat_power": "6071조 1908억 5329만",
+          "combat_power_value": 607119085329,
+          "rank_in_guild": 15
+        },
+        "민들레꽃": {
+          "nickname": "민들레꽃",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "6041조 1865억 9604만",
+          "combat_power_value": 604118659604,
+          "rank_in_guild": 16
+        },
+        "비스밤": {
+          "nickname": "비스밤",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "5852조 3249억 2612만",
+          "combat_power_value": 585232492612,
+          "rank_in_guild": 17
+        },
+        "폼피츠": {
+          "nickname": "폼피츠",
+          "job_name": "나이트로드",
+          "level": 113,
+          "combat_power": "5430조 1783억 5069만",
+          "combat_power_value": 543017835069,
+          "rank_in_guild": 18
+        },
+        "정태준": {
+          "nickname": "정태준",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "5349조 2603억 3453만",
+          "combat_power_value": 534926033453,
+          "rank_in_guild": 19
+        },
+        "뽀송히": {
+          "nickname": "뽀송히",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 113,
+          "combat_power": "5319조 1721억 8710만",
+          "combat_power_value": 531917218710,
+          "rank_in_guild": 20
+        },
+        "컨덱": {
+          "nickname": "컨덱",
+          "job_name": "히어로",
+          "level": 114,
+          "combat_power": "4844조 4725억 8894만",
+          "combat_power_value": 484447258894,
+          "rank_in_guild": 21
+        },
+        "좀치는형님": {
+          "nickname": "좀치는형님",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "4675조 2078억 5015만",
+          "combat_power_value": 467520785015,
+          "rank_in_guild": 22
+        },
+        "호우기": {
+          "nickname": "호우기",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "4523조 6262억 1726만",
+          "combat_power_value": 452362621726,
+          "rank_in_guild": 23
+        },
+        "킹왕짱": {
+          "nickname": "킹왕짱",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "4485조 5208억 7250만",
+          "combat_power_value": 448552087250,
+          "rank_in_guild": 24
+        },
+        "솔인": {
+          "nickname": "솔인",
+          "job_name": "팔라딘",
+          "level": 113,
+          "combat_power": "4081조 8965억 2261만",
+          "combat_power_value": 408189652261,
+          "rank_in_guild": 25
+        },
+        "중천": {
+          "nickname": "중천",
+          "job_name": "나이트로드",
+          "level": 112,
+          "combat_power": "3364조 7453억 7094만",
+          "combat_power_value": 336474537094,
+          "rank_in_guild": 26
+        },
+        "버드텐": {
+          "nickname": "버드텐",
+          "job_name": "보우마스터",
+          "level": 113,
+          "combat_power": "2832조 3116억 8344만",
+          "combat_power_value": 283231168344,
+          "rank_in_guild": 27
+        },
+        "팡대지": {
+          "nickname": "팡대지",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "2488조 9251억 2791만",
+          "combat_power_value": 248892512791,
+          "rank_in_guild": 28
+        },
+        "데졍": {
+          "nickname": "데졍",
+          "job_name": "",
+          "level": 113,
+          "combat_power": "2249조 6531억 9547만",
+          "combat_power_value": 224965319547,
+          "rank_in_guild": 29
+        },
+        "아르미느": {
+          "nickname": "아르미느",
+          "job_name": "히어로",
+          "level": 111,
+          "combat_power": "1440조 2561억 7624만",
+          "combat_power_value": 144025617624,
+          "rank_in_guild": 30
+        }
+      },
+      "top10_keys": [
+        "루넨",
+        "엘라임",
+        "굴러가는일상",
+        "지지유아",
+        "흑두부",
+        "서포터즈",
+        "뻥뻥",
+        "KR#TAKIN9CP37",
+        "자유이용껀",
+        "불보독지"
+      ],
+      "job_counts": {
+        "미확인": 2,
+        "히어로": 4,
+        "비숍": 8,
+        "섀도어": 2,
+        "나이트로드": 6,
+        "보우마스터": 3,
+        "아크메이지(불,독)": 1,
+        "아크메이지(썬,콜)": 2,
+        "바이퍼": 1,
+        "팔라딘": 1
+      }
+    },
+    "페어플레이": {
+      "guild_name": "페어플레이",
+      "guild_power_value": 34292139470120,
+      "member_count": 29,
+      "listed_member_count": 29,
+      "member_count_gap": 0,
+      "avg_level": 114.6,
+      "global_rank": "482",
+      "server_rank": "25위",
+      "simulation_rank": 2,
+      "simulation_score": 465160842,
+      "members": {
+        "로니비비": {
+          "nickname": "로니비비",
+          "job_name": "나이트로드",
+          "level": 118,
+          "combat_power": "4경 6592조 6188억 2016만",
+          "combat_power_value": 4659261882016,
+          "rank_in_guild": 1
+        },
+        "해적지기": {
+          "nickname": "해적지기",
+          "job_name": "바이퍼",
+          "level": 117,
+          "combat_power": "3경 5065조 8513억 9906만",
+          "combat_power_value": 3506585139906,
+          "rank_in_guild": 2
+        },
+        "x하늘x": {
+          "nickname": "x하늘x",
+          "job_name": "나이트로드",
+          "level": 118,
+          "combat_power": "2경 4147조 7850억 5613만",
+          "combat_power_value": 2414778505613,
+          "rank_in_guild": 3
+        },
+        "강약중강약": {
+          "nickname": "강약중강약",
+          "job_name": "",
+          "level": 116,
+          "combat_power": "2경 495조 7659억 2093만",
+          "combat_power_value": 2049576592093,
+          "rank_in_guild": 4
+        },
+        "하건1": {
+          "nickname": "하건1",
+          "job_name": "나이트로드",
+          "level": 116,
+          "combat_power": "1경 7043조 6234억 3241만",
+          "combat_power_value": 1704362343241,
+          "rank_in_guild": 5
+        },
+        "헤미미": {
+          "nickname": "헤미미",
+          "job_name": "바이퍼",
+          "level": 117,
+          "combat_power": "1경 6668조 8213억 9854만",
+          "combat_power_value": 1666882139854,
+          "rank_in_guild": 6
+        },
+        "주패빈다": {
+          "nickname": "주패빈다",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 5757조 3049억 9686만",
+          "combat_power_value": 1575730499686,
+          "rank_in_guild": 7
+        },
+        "리비에르2": {
+          "nickname": "리비에르2",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "1경 3312조 3317억 1123만",
+          "combat_power_value": 1331233171123,
+          "rank_in_guild": 8
+        },
+        "더서니": {
+          "nickname": "더서니",
+          "job_name": "바이퍼",
+          "level": 116,
+          "combat_power": "1경 3126조 7274억 2904만",
+          "combat_power_value": 1312672742904,
+          "rank_in_guild": 9
+        },
+        "도H지": {
+          "nickname": "도H지",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 2443조 1218억 2321만",
+          "combat_power_value": 1244312182321,
+          "rank_in_guild": 10
+        },
+        "헤끅": {
+          "nickname": "헤끅",
+          "job_name": "섀도어",
+          "level": 115,
+          "combat_power": "1경 2372조 879억 3514만",
+          "combat_power_value": 1237208793514,
+          "rank_in_guild": 11
+        },
+        "칼든남자": {
+          "nickname": "칼든남자",
+          "job_name": "캡틴",
+          "level": 115,
+          "combat_power": "1경 1250조 699억 8360만",
+          "combat_power_value": 1125006998360,
+          "rank_in_guild": 12
+        },
+        "론띠": {
+          "nickname": "론띠",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 1153조 7970억 7782만",
+          "combat_power_value": 1115379707782,
+          "rank_in_guild": 13
+        },
+        "타락파워마법": {
+          "nickname": "타락파워마법",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 533조 2105억 8904만",
+          "combat_power_value": 1053321058904,
+          "rank_in_guild": 14
+        },
+        "랑린루정": {
+          "nickname": "랑린루정",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "9363조 6961억 9641만",
+          "combat_power_value": 936369619641,
+          "rank_in_guild": 15
+        },
+        "찌희공주": {
+          "nickname": "찌희공주",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "7921조 2636억 3116만",
+          "combat_power_value": 792126363116,
+          "rank_in_guild": 16
+        },
+        "민종잉": {
+          "nickname": "민종잉",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "6960조 2476억 1218만",
+          "combat_power_value": 696024761218,
+          "rank_in_guild": 17
+        },
+        "쀼공": {
+          "nickname": "쀼공",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "6808조 5078억 8179만",
+          "combat_power_value": 680850788179,
+          "rank_in_guild": 18
+        },
+        "숯돌": {
+          "nickname": "숯돌",
+          "job_name": "나이트로드",
+          "level": 116,
+          "combat_power": "6316조 2046억 7357만",
+          "combat_power_value": 631620467357,
+          "rank_in_guild": 19
+        },
+        "슈퍼본": {
+          "nickname": "슈퍼본",
+          "job_name": "섀도어",
+          "level": 114,
+          "combat_power": "6175조 1281억 2242만",
+          "combat_power_value": 617512812242,
+          "rank_in_guild": 20
+        },
+        "우주토깽": {
+          "nickname": "우주토깽",
+          "job_name": "섀도어",
+          "level": 114,
+          "combat_power": "6061조 2485억 1933만",
+          "combat_power_value": 606124851933,
+          "rank_in_guild": 21
+        },
+        "가출소년": {
+          "nickname": "가출소년",
+          "job_name": "나이트로드",
+          "level": 114,
+          "combat_power": "6013조 251억 1761만",
+          "combat_power_value": 601302511761,
+          "rank_in_guild": 22
+        },
+        "삼국시대": {
+          "nickname": "삼국시대",
+          "job_name": "나이트로드",
+          "level": 112,
+          "combat_power": "5527조 6098억 9450만",
+          "combat_power_value": 552760989450,
+          "rank_in_guild": 23
+        },
+        "뭔대": {
+          "nickname": "뭔대",
+          "job_name": "나이트로드",
+          "level": 113,
+          "combat_power": "5301조 7032억 3735만",
+          "combat_power_value": 530170323735,
+          "rank_in_guild": 24
+        },
+        "오이시맨": {
+          "nickname": "오이시맨",
+          "job_name": "신궁",
+          "level": 112,
+          "combat_power": "5150조 2397억 2558만",
+          "combat_power_value": 515023972558,
+          "rank_in_guild": 25
+        },
+        "지리구요": {
+          "nickname": "지리구요",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 113,
+          "combat_power": "4341조 3503억 6970만",
+          "combat_power_value": 434135036970,
+          "rank_in_guild": 26
+        },
+        "찢는놈": {
+          "nickname": "찢는놈",
+          "job_name": "히어로",
+          "level": 113,
+          "combat_power": "3512조 5168억 1032만",
+          "combat_power_value": 351251681032,
+          "rank_in_guild": 27
+        },
+        "위무": {
+          "nickname": "위무",
+          "job_name": "섀도어",
+          "level": 112,
+          "combat_power": "3195조 6166억 1055만",
+          "combat_power_value": 319561661055,
+          "rank_in_guild": 28
+        },
+        "푸레파인": {
+          "nickname": "푸레파인",
+          "job_name": "팔라딘",
+          "level": 107,
+          "combat_power": "309조 9187억 2543만",
+          "combat_power_value": 30991872543,
+          "rank_in_guild": 29
+        }
+      },
+      "top10_keys": [
+        "로니비비",
+        "해적지기",
+        "x하늘x",
+        "강약중강약",
+        "하건1",
+        "헤미미",
+        "주패빈다",
+        "리비에르2",
+        "더서니",
+        "도H지"
+      ],
+      "job_counts": {
+        "나이트로드": 7,
+        "바이퍼": 3,
+        "미확인": 1,
+        "비숍": 9,
+        "섀도어": 4,
+        "캡틴": 1,
+        "신궁": 1,
+        "아크메이지(썬,콜)": 1,
+        "히어로": 1,
+        "팔라딘": 1
+      }
+    },
+    "레고": {
+      "guild_name": "레고",
+      "guild_power_value": 33578210117587,
+      "member_count": 29,
+      "listed_member_count": 29,
+      "member_count_gap": 0,
+      "avg_level": 114.1,
+      "global_rank": "487",
+      "server_rank": "27위",
+      "simulation_rank": 5,
+      "simulation_score": 449159818,
+      "members": {
+        "뮨느": {
+          "nickname": "뮨느",
+          "job_name": "비숍",
+          "level": 119,
+          "combat_power": "7경 6779조 7947억 3138만",
+          "combat_power_value": 7677979473138,
+          "rank_in_guild": 1
+        },
+        "댕집사": {
+          "nickname": "댕집사",
+          "job_name": "팔라딘",
+          "level": 118,
+          "combat_power": "3경 2400조 8825억 8881만",
+          "combat_power_value": 3240088258881,
+          "rank_in_guild": 2
+        },
+        "세계최강검사": {
+          "nickname": "세계최강검사",
+          "job_name": "히어로",
+          "level": 116,
+          "combat_power": "2경 6742조 5141억 3721만",
+          "combat_power_value": 2674251413721,
+          "rank_in_guild": 3
+        },
+        "탈봉": {
+          "nickname": "탈봉",
+          "job_name": "나이트로드",
+          "level": 117,
+          "combat_power": "2경 5618조 7335억 1319만",
+          "combat_power_value": 2561873351319,
+          "rank_in_guild": 4
+        },
+        "빵장수요셉": {
+          "nickname": "빵장수요셉",
+          "job_name": "나이트로드",
+          "level": 116,
+          "combat_power": "2경 269조 3308억 2950만",
+          "combat_power_value": 2026933082950,
+          "rank_in_guild": 5
+        },
+        "임다빈": {
+          "nickname": "임다빈",
+          "job_name": "비숍",
+          "level": 117,
+          "combat_power": "2경 145조 3037억 9550만",
+          "combat_power_value": 2014530379550,
+          "rank_in_guild": 6
+        },
+        "슷힐콩": {
+          "nickname": "슷힐콩",
+          "job_name": "섀도어",
+          "level": 116,
+          "combat_power": "1경 6321조 449억 6769만",
+          "combat_power_value": 1632104496769,
+          "rank_in_guild": 7
+        },
+        "뮤료": {
+          "nickname": "뮤료",
+          "job_name": "섀도어",
+          "level": 115,
+          "combat_power": "1경 2272조 4626억 5317만",
+          "combat_power_value": 1227246265317,
+          "rank_in_guild": 8
+        },
+        "홍록기": {
+          "nickname": "홍록기",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "1경 2265조 8926억 7227만",
+          "combat_power_value": 1226589267227,
+          "rank_in_guild": 9
+        },
+        "덮덮밥": {
+          "nickname": "덮덮밥",
+          "job_name": "아크메이지(불,독)",
+          "level": 115,
+          "combat_power": "1경 445조 4274억 6240만",
+          "combat_power_value": 1044542746240,
+          "rank_in_guild": 10
+        },
+        "방승우": {
+          "nickname": "방승우",
+          "job_name": "캡틴",
+          "level": 115,
+          "combat_power": "9749조 6779억 4378만",
+          "combat_power_value": 974967794378,
+          "rank_in_guild": 11
+        },
+        "서준마덜": {
+          "nickname": "서준마덜",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "8991조 3746억 8982만",
+          "combat_power_value": 899137468982,
+          "rank_in_guild": 12
+        },
+        "왓챠": {
+          "nickname": "왓챠",
+          "job_name": "나이트로드",
+          "level": 113,
+          "combat_power": "8901조 736억 111만",
+          "combat_power_value": 890107360111,
+          "rank_in_guild": 13
+        },
+        "뽕법": {
+          "nickname": "뽕법",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "8241조 7607억 9744만",
+          "combat_power_value": 824176079744,
+          "rank_in_guild": 14
+        },
+        "스티븐호킹": {
+          "nickname": "스티븐호킹",
+          "job_name": "",
+          "level": 113,
+          "combat_power": "6451조 5283억 6827만",
+          "combat_power_value": 645152836827,
+          "rank_in_guild": 15
+        },
+        "노호싀": {
+          "nickname": "노호싀",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "5380조 3326억 2181만",
+          "combat_power_value": 538033262181,
+          "rank_in_guild": 16
+        },
+        "빵겅슈": {
+          "nickname": "빵겅슈",
+          "job_name": "캡틴",
+          "level": 112,
+          "combat_power": "3960조 830억 1314만",
+          "combat_power_value": 396008301314,
+          "rank_in_guild": 17
+        },
+        "파월에이드": {
+          "nickname": "파월에이드",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 114,
+          "combat_power": "3729조 5416억 34만",
+          "combat_power_value": 372954160034,
+          "rank_in_guild": 18
+        },
+        "꼼데가르송": {
+          "nickname": "꼼데가르송",
+          "job_name": "나이트로드",
+          "level": 114,
+          "combat_power": "3680조 263억 8239만",
+          "combat_power_value": 368002638239,
+          "rank_in_guild": 19
+        },
+        "법솨": {
+          "nickname": "법솨",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "3339조 2138억 195만",
+          "combat_power_value": 333921380195,
+          "rank_in_guild": 20
+        },
+        "김상김": {
+          "nickname": "김상김",
+          "job_name": "섀도어",
+          "level": 113,
+          "combat_power": "3332조 2917억 361만",
+          "combat_power_value": 333229170361,
+          "rank_in_guild": 21
+        },
+        "sssui": {
+          "nickname": "sssui",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "2783조 1480억 4863만",
+          "combat_power_value": 278314804863,
+          "rank_in_guild": 22
+        },
+        "체험용": {
+          "nickname": "체험용",
+          "job_name": "보우마스터",
+          "level": 113,
+          "combat_power": "2711조 5705억 3359만",
+          "combat_power_value": 271157053359,
+          "rank_in_guild": 23
+        },
+        "무과금과금러": {
+          "nickname": "무과금과금러",
+          "job_name": "나이트로드",
+          "level": 112,
+          "combat_power": "2571조 1407억 4193만",
+          "combat_power_value": 257114074193,
+          "rank_in_guild": 24
+        },
+        "강해륀남친": {
+          "nickname": "강해륀남친",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2239조 1155억 3207만",
+          "combat_power_value": 223911553207,
+          "rank_in_guild": 25
+        },
+        "봉찬근": {
+          "nickname": "봉찬근",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2232조 6613억 5639만",
+          "combat_power_value": 223266135639,
+          "rank_in_guild": 26
+        },
+        "참야": {
+          "nickname": "참야",
+          "job_name": "캡틴",
+          "level": 113,
+          "combat_power": "1889조 4928억 9567만",
+          "combat_power_value": 188949289567,
+          "rank_in_guild": 27
+        },
+        "전애텽": {
+          "nickname": "전애텽",
+          "job_name": "캡틴",
+          "level": 110,
+          "combat_power": "1188조 6942억 3883만",
+          "combat_power_value": 118869423883,
+          "rank_in_guild": 28
+        },
+        "유포스터": {
+          "nickname": "유포스터",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "1165조 386억 7510만",
+          "combat_power_value": 116503867510,
+          "rank_in_guild": 29
+        }
+      },
+      "top10_keys": [
+        "뮨느",
+        "댕집사",
+        "세계최강검사",
+        "탈봉",
+        "빵장수요셉",
+        "임다빈",
+        "슷힐콩",
+        "뮤료",
+        "홍록기",
+        "덮덮밥"
+      ],
+      "job_counts": {
+        "비숍": 10,
+        "팔라딘": 1,
+        "히어로": 1,
+        "나이트로드": 6,
+        "섀도어": 3,
+        "아크메이지(불,독)": 1,
+        "캡틴": 4,
+        "미확인": 1,
+        "아크메이지(썬,콜)": 1,
+        "보우마스터": 1
+      }
+    },
+    "극강": {
+      "guild_name": "극강",
+      "guild_power_value": 30526256428151,
+      "member_count": 30,
+      "listed_member_count": 30,
+      "member_count_gap": 0,
+      "avg_level": 114.1,
+      "global_rank": "507",
+      "server_rank": "28위",
+      "simulation_rank": 6,
+      "simulation_score": 427363478,
+      "members": {
+        "주꺼벙": {
+          "nickname": "주꺼벙",
+          "job_name": "비숍",
+          "level": 119,
+          "combat_power": "10경 4876조 1345억 8338만",
+          "combat_power_value": 10487613458338,
+          "rank_in_guild": 1
+        },
+        "영쟈이": {
+          "nickname": "영쟈이",
+          "job_name": "히어로",
+          "level": 118,
+          "combat_power": "3경 715조 4293억 1239만",
+          "combat_power_value": 3071542931239,
+          "rank_in_guild": 2
+        },
+        "겅겅": {
+          "nickname": "겅겅",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 2348조 4474억 2421만",
+          "combat_power_value": 1234844742421,
+          "rank_in_guild": 3
+        },
+        "상우킹": {
+          "nickname": "상우킹",
+          "job_name": "캡틴",
+          "level": 114,
+          "combat_power": "1경 1327조 3360억 6757만",
+          "combat_power_value": 1132733606757,
+          "rank_in_guild": 4
+        },
+        "서북구썬콜": {
+          "nickname": "서북구썬콜",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "1경 1090조 8945억 8682만",
+          "combat_power_value": 1109089458682,
+          "rank_in_guild": 5
+        },
+        "근본전투력": {
+          "nickname": "근본전투력",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 115,
+          "combat_power": "9589조 7726억 3711만",
+          "combat_power_value": 958977263711,
+          "rank_in_guild": 6
+        },
+        "붕싸": {
+          "nickname": "붕싸",
+          "job_name": "다크나이트",
+          "level": 116,
+          "combat_power": "9547조 2463억 3896만",
+          "combat_power_value": 954724633896,
+          "rank_in_guild": 7
+        },
+        "썬더주니어": {
+          "nickname": "썬더주니어",
+          "job_name": "바이퍼",
+          "level": 116,
+          "combat_power": "9537조 5599억 6824만",
+          "combat_power_value": 953755996824,
+          "rank_in_guild": 8
+        },
+        "아무일도없듯": {
+          "nickname": "아무일도없듯",
+          "job_name": "히어로",
+          "level": 116,
+          "combat_power": "9123조 6588억 9873만",
+          "combat_power_value": 912365889873,
+          "rank_in_guild": 9
+        },
+        "헤렌": {
+          "nickname": "헤렌",
+          "job_name": "히어로",
+          "level": 116,
+          "combat_power": "8108조 9490억 4229만",
+          "combat_power_value": 810894904229,
+          "rank_in_guild": 10
+        },
+        "불톡": {
+          "nickname": "불톡",
+          "job_name": "섀도어",
+          "level": 113,
+          "combat_power": "7989조 4116억 6681만",
+          "combat_power_value": 798941166681,
+          "rank_in_guild": 11
+        },
+        "개꺼벙": {
+          "nickname": "개꺼벙",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 116,
+          "combat_power": "7763조 8287억 5109만",
+          "combat_power_value": 776382875109,
+          "rank_in_guild": 12
+        },
+        "방모찌": {
+          "nickname": "방모찌",
+          "job_name": "섀도어",
+          "level": 114,
+          "combat_power": "7576조 4165억 9545만",
+          "combat_power_value": 757641659545,
+          "rank_in_guild": 13
+        },
+        "sasi": {
+          "nickname": "sasi",
+          "job_name": "보우마스터",
+          "level": 115,
+          "combat_power": "7429조 7208억 3566만",
+          "combat_power_value": 742972083566,
+          "rank_in_guild": 14
+        },
+        "떠꺼벙": {
+          "nickname": "떠꺼벙",
+          "job_name": "히어로",
+          "level": 114,
+          "combat_power": "7057조 1362억 4324만",
+          "combat_power_value": 705713624324,
+          "rank_in_guild": 15
+        },
+        "지발된좀": {
+          "nickname": "지발된좀",
+          "job_name": "나이트로드",
+          "level": 114,
+          "combat_power": "7003조 6882억 8232만",
+          "combat_power_value": 700368828232,
+          "rank_in_guild": 16
+        },
+        "쨩아23": {
+          "nickname": "쨩아23",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 114,
+          "combat_power": "5063조 5751억 8549만",
+          "combat_power_value": 506357518549,
+          "rank_in_guild": 17
+        },
+        "엉덩복": {
+          "nickname": "엉덩복",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "4716조 8306억 5099만",
+          "combat_power_value": 471683065099,
+          "rank_in_guild": 18
+        },
+        "이현우": {
+          "nickname": "이현우",
+          "job_name": "바이퍼",
+          "level": 112,
+          "combat_power": "4240조 9074억 7437만",
+          "combat_power_value": 424090747437,
+          "rank_in_guild": 19
+        },
+        "유명근": {
+          "nickname": "유명근",
+          "job_name": "나이트로드",
+          "level": 112,
+          "combat_power": "3611조 8668억 2384만",
+          "combat_power_value": 361186682384,
+          "rank_in_guild": 20
+        },
+        "범서당": {
+          "nickname": "범서당",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "3580조 4784억 7958만",
+          "combat_power_value": 358047847958,
+          "rank_in_guild": 21
+        },
+        "사천소노히": {
+          "nickname": "사천소노히",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "3387조 7449억 8153만",
+          "combat_power_value": 338774498153,
+          "rank_in_guild": 22
+        },
+        "아니해줘시러": {
+          "nickname": "아니해줘시러",
+          "job_name": "아크메이지(썬,콜)",
+          "level": 114,
+          "combat_power": "3219조 4985억 3941만",
+          "combat_power_value": 321949853941,
+          "rank_in_guild": 23
+        },
+        "아릔": {
+          "nickname": "아릔",
+          "job_name": "섀도어",
+          "level": 112,
+          "combat_power": "3209조 9975억 2136만",
+          "combat_power_value": 320999752136,
+          "rank_in_guild": 24
+        },
+        "쿠까미": {
+          "nickname": "쿠까미",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2867조 1019억 2656만",
+          "combat_power_value": 286710192656,
+          "rank_in_guild": 25
+        },
+        "재거": {
+          "nickname": "재거",
+          "job_name": "섀도어",
+          "level": 113,
+          "combat_power": "2520조 5666억 8942만",
+          "combat_power_value": 252056668942,
+          "rank_in_guild": 26
+        },
+        "엔트로시스": {
+          "nickname": "엔트로시스",
+          "job_name": "히어로",
+          "level": 112,
+          "combat_power": "2142조 8520억 5206만",
+          "combat_power_value": 214285205206,
+          "rank_in_guild": 27
+        },
+        "신참": {
+          "nickname": "신참",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "2130조 8073억 992만",
+          "combat_power_value": 213080730992,
+          "rank_in_guild": 28
+        },
+        "떠이": {
+          "nickname": "떠이",
+          "job_name": "바이퍼",
+          "level": 112,
+          "combat_power": "1976조 881억 9704만",
+          "combat_power_value": 197608819704,
+          "rank_in_guild": 29
+        },
+        "문뭐르기니": {
+          "nickname": "문뭐르기니",
+          "job_name": "섀도어",
+          "level": 112,
+          "combat_power": "1508조 6172억 1550만",
+          "combat_power_value": 150861721550,
+          "rank_in_guild": 30
+        }
+      },
+      "top10_keys": [
+        "주꺼벙",
+        "영쟈이",
+        "겅겅",
+        "상우킹",
+        "서북구썬콜",
+        "근본전투력",
+        "붕싸",
+        "썬더주니어",
+        "아무일도없듯",
+        "헤렌"
+      ],
+      "job_counts": {
+        "비숍": 7,
+        "히어로": 5,
+        "캡틴": 1,
+        "아크메이지(썬,콜)": 4,
+        "다크나이트": 1,
+        "바이퍼": 4,
+        "섀도어": 5,
+        "보우마스터": 1,
+        "나이트로드": 2
+      }
+    },
+    "달보드": {
+      "guild_name": "달보드",
+      "guild_power_value": 34492787133424,
+      "member_count": 29,
+      "listed_member_count": 29,
+      "member_count_gap": 0,
+      "avg_level": 113.5,
+      "global_rank": "479",
+      "server_rank": "7위",
+      "simulation_rank": 7,
+      "simulation_score": 423524717,
+      "members": {
+        "가녜": {
+          "nickname": "가녜",
+          "job_name": "비숍",
+          "level": 120,
+          "combat_power": "10경 2076조 496억 9707만",
+          "combat_power_value": 10207604969707,
+          "rank_in_guild": 1
+        },
+        "화란춘성": {
+          "nickname": "화란춘성",
+          "job_name": "캡틴",
+          "level": 118,
+          "combat_power": "7경 4070조 4098억 5337만",
+          "combat_power_value": 7407040985337,
+          "rank_in_guild": 2
+        },
+        "마농잉": {
+          "nickname": "마농잉",
+          "job_name": "섀도어",
+          "level": 116,
+          "combat_power": "2경 6591조 3618억 319만",
+          "combat_power_value": 2659136180319,
+          "rank_in_guild": 3
+        },
+        "깅콩": {
+          "nickname": "깅콩",
+          "job_name": "바이퍼",
+          "level": 117,
+          "combat_power": "2경 5267조 4655억 8675만",
+          "combat_power_value": 2526746558675,
+          "rank_in_guild": 4
+        },
+        "꽃길v": {
+          "nickname": "꽃길v",
+          "job_name": "캡틴",
+          "level": 115,
+          "combat_power": "2경 2160조 7921억 4666만",
+          "combat_power_value": 2216079214666,
+          "rank_in_guild": 5
+        },
+        "짭수짱": {
+          "nickname": "짭수짱",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "1경 5747조 309억 1513만",
+          "combat_power_value": 1574703091513,
+          "rank_in_guild": 6
+        },
+        "진철v": {
+          "nickname": "진철v",
+          "job_name": "섀도어",
+          "level": 114,
+          "combat_power": "6449조 1668억 9156만",
+          "combat_power_value": 644916689156,
+          "rank_in_guild": 7
+        },
+        "마움이": {
+          "nickname": "마움이",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "6432조 4222억 2127만",
+          "combat_power_value": 643242222127,
+          "rank_in_guild": 8
+        },
+        "다크신서시스": {
+          "nickname": "다크신서시스",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "6302조 2266억 7331만",
+          "combat_power_value": 630222667331,
+          "rank_in_guild": 9
+        },
+        "네오테크": {
+          "nickname": "네오테크",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "5889조 7109억 7810만",
+          "combat_power_value": 588971097810,
+          "rank_in_guild": 10
+        },
+        "BAENNER": {
+          "nickname": "BAENNER",
+          "job_name": "나이트워커",
+          "level": 113,
+          "combat_power": "4751조 978억 6780만",
+          "combat_power_value": 475109786780,
+          "rank_in_guild": 11
+        },
+        "호오오리": {
+          "nickname": "호오오리",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "4563조 6221억 919만",
+          "combat_power_value": 456362210919,
+          "rank_in_guild": 12
+        },
+        "쩡구링": {
+          "nickname": "쩡구링",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "4345조 2379억 8926만",
+          "combat_power_value": 434523798926,
+          "rank_in_guild": 13
+        },
+        "월척을낚으러": {
+          "nickname": "월척을낚으러",
+          "job_name": "캡틴",
+          "level": 114,
+          "combat_power": "4255조 4592억 212만",
+          "combat_power_value": 425545920212,
+          "rank_in_guild": 14
+        },
+        "겉절이팝니다": {
+          "nickname": "겉절이팝니다",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "4191조 745억 4030만",
+          "combat_power_value": 419107454030,
+          "rank_in_guild": 15
+        },
+        "썰롱이": {
+          "nickname": "썰롱이",
+          "job_name": "나이트워커",
+          "level": 113,
+          "combat_power": "3743조 7239억 7930만",
+          "combat_power_value": 374372397930,
+          "rank_in_guild": 16
+        },
+        "셔뮤": {
+          "nickname": "셔뮤",
+          "job_name": "팔라딘",
+          "level": 114,
+          "combat_power": "3730조 6956억 1909만",
+          "combat_power_value": 373069561909,
+          "rank_in_guild": 17
+        },
+        "슘쟁이": {
+          "nickname": "슘쟁이",
+          "job_name": "캡틴",
+          "level": 113,
+          "combat_power": "3048조 124억 4141만",
+          "combat_power_value": 304801244141,
+          "rank_in_guild": 18
+        },
+        "묵은지팔아요": {
+          "nickname": "묵은지팔아요",
+          "job_name": "캡틴",
+          "level": 112,
+          "combat_power": "2979조 6982억 9138만",
+          "combat_power_value": 297969829138,
+          "rank_in_guild": 19
+        },
+        "범하링": {
+          "nickname": "범하링",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2896조 2202억 776만",
+          "combat_power_value": 289622020776,
+          "rank_in_guild": 20
+        },
+        "히어로방": {
+          "nickname": "히어로방",
+          "job_name": "바이퍼",
+          "level": 112,
+          "combat_power": "2586조 1119억 1506만",
+          "combat_power_value": 258611191506,
+          "rank_in_guild": 21
+        },
+        "권뭉": {
+          "nickname": "권뭉",
+          "job_name": "바이퍼",
+          "level": 112,
+          "combat_power": "2573조 4841억 2752만",
+          "combat_power_value": 257348412752,
+          "rank_in_guild": 22
+        },
+        "째깅해동": {
+          "nickname": "째깅해동",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2348조 1692억 8674만",
+          "combat_power_value": 234816928674,
+          "rank_in_guild": 23
+        },
+        "우만동법사": {
+          "nickname": "우만동법사",
+          "job_name": "비숍",
+          "level": 112,
+          "combat_power": "2062조 617억 1196만",
+          "combat_power_value": 206206171196,
+          "rank_in_guild": 24
+        },
+        "표독얌": {
+          "nickname": "표독얌",
+          "job_name": "섀도어",
+          "level": 112,
+          "combat_power": "1982조 243억 9773만",
+          "combat_power_value": 198202439773,
+          "rank_in_guild": 25
+        },
+        "먼지밤": {
+          "nickname": "먼지밤",
+          "job_name": "나이트로드",
+          "level": 110,
+          "combat_power": "1184조 2010억 4337만",
+          "combat_power_value": 118420104337,
+          "rank_in_guild": 26
+        },
+        "잉어얌": {
+          "nickname": "잉어얌",
+          "job_name": "비숍",
+          "level": 111,
+          "combat_power": "1089조 9467억 1966만",
+          "combat_power_value": 108994671966,
+          "rank_in_guild": 27
+        },
+        "해응이아빠": {
+          "nickname": "해응이아빠",
+          "job_name": "섀도어",
+          "level": 111,
+          "combat_power": "989조 9120억 4563만",
+          "combat_power_value": 98991204563,
+          "rank_in_guild": 28
+        },
+        "냐옹고양이": {
+          "nickname": "냐옹고양이",
+          "job_name": "비숍",
+          "level": 111,
+          "combat_power": "620조 4810억 7241만",
+          "combat_power_value": 62048107241,
+          "rank_in_guild": 29
+        }
+      },
+      "top10_keys": [
+        "가녜",
+        "화란춘성",
+        "마농잉",
+        "깅콩",
+        "꽃길v",
+        "짭수짱",
+        "진철v",
+        "마움이",
+        "다크신서시스",
+        "네오테크"
+      ],
+      "job_counts": {
+        "비숍": 8,
+        "캡틴": 5,
+        "섀도어": 4,
+        "바이퍼": 7,
+        "나이트로드": 2,
+        "나이트워커": 2,
+        "팔라딘": 1
+      }
+    },
+    "무닌": {
+      "guild_name": "무닌",
+      "guild_power_value": 29890289306028,
+      "member_count": 28,
+      "listed_member_count": 29,
+      "member_count_gap": 0,
+      "avg_level": 111.6,
+      "global_rank": "516",
+      "server_rank": "5위",
+      "simulation_rank": 4,
+      "simulation_score": 455139153,
+      "members": {
+        "규동입니다": {
+          "nickname": "규동입니다",
+          "job_name": "비숍",
+          "level": 118,
+          "combat_power": "5경 305조 7325억 7190만",
+          "combat_power_value": 5030573257190,
+          "rank_in_guild": 1
+        },
+        "트랜": {
+          "nickname": "트랜",
+          "job_name": "비숍",
+          "level": 117,
+          "combat_power": "4경 4884조 369억 2031만",
+          "combat_power_value": 4488403692031,
+          "rank_in_guild": 2
+        },
+        "미야고의빠루": {
+          "nickname": "미야고의빠루",
+          "job_name": "바이퍼",
+          "level": 119,
+          "combat_power": "4경 2894조 7121억 7916만",
+          "combat_power_value": 4289471217916,
+          "rank_in_guild": 3
+        },
+        "임펄스": {
+          "nickname": "임펄스",
+          "job_name": "",
+          "level": 117,
+          "combat_power": "1경 8136조 3797억 6673만",
+          "combat_power_value": 1813637976673,
+          "rank_in_guild": 4
+        },
+        "황만배": {
+          "nickname": "황만배",
+          "job_name": "보우마스터",
+          "level": 116,
+          "combat_power": "1경 7681조 1949억 4996만",
+          "combat_power_value": 1768119494996,
+          "rank_in_guild": 5
+        },
+        "땀쟁이": {
+          "nickname": "땀쟁이",
+          "job_name": "비숍",
+          "level": 116,
+          "combat_power": "1경 5577조 2195억 2254만",
+          "combat_power_value": 1557721952254,
+          "rank_in_guild": 6
+        },
+        "더모": {
+          "nickname": "더모",
+          "job_name": "나이트로드",
+          "level": 115,
+          "combat_power": "1경 3511조 5009억 1319만",
+          "combat_power_value": 1351150091319,
+          "rank_in_guild": 7
+        },
+        "캡틴니니아": {
+          "nickname": "캡틴니니아",
+          "job_name": "보우마스터",
+          "level": 116,
+          "combat_power": "1경 1344조 784억 9761만",
+          "combat_power_value": 1134407849761,
+          "rank_in_guild": 8
+        },
+        "KR#VLM37OFIJV": {
+          "nickname": "KR#VLM37OFIJV",
+          "job_name": "비숍",
+          "level": 115,
+          "combat_power": "1경 746조 441억 4221만",
+          "combat_power_value": 1074604414221,
+          "rank_in_guild": 9
+        },
+        "이촌남": {
+          "nickname": "이촌남",
+          "job_name": "보우마스터",
+          "level": 114,
+          "combat_power": "8175조 2715억 6957만",
+          "combat_power_value": 817527156957,
+          "rank_in_guild": 10
+        },
+        "목죵": {
+          "nickname": "목죵",
+          "job_name": "비숍",
+          "level": 114,
+          "combat_power": "6775조 2797억 539만",
+          "combat_power_value": 677527970539,
+          "rank_in_guild": 11
+        },
+        "무패우승": {
+          "nickname": "무패우승",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "6235조 3534억 2222만",
+          "combat_power_value": 623535342222,
+          "rank_in_guild": 12
+        },
+        "cc환cc": {
+          "nickname": "cc환cc",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "6110조 7754억 5610만",
+          "combat_power_value": 611077545610,
+          "rank_in_guild": 13
+        },
+        "HJeongHun": {
+          "nickname": "HJeongHun",
+          "job_name": "바이퍼",
+          "level": 115,
+          "combat_power": "5805조 2197억 7167만",
+          "combat_power_value": 580521977167,
+          "rank_in_guild": 14
+        },
+        "하숩": {
+          "nickname": "하숩",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "5564조 2731억 9515만",
+          "combat_power_value": 556427319515,
+          "rank_in_guild": 15
+        },
+        "이우찬이": {
+          "nickname": "이우찬이",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "4191조 721억 7805만",
+          "combat_power_value": 419107217805,
+          "rank_in_guild": 16
+        },
+        "Hennessey": {
+          "nickname": "Hennessey",
+          "job_name": "캡틴",
+          "level": 114,
+          "combat_power": "4160조 5721억 8532만",
+          "combat_power_value": 416057218532,
+          "rank_in_guild": 17
+        },
+        "담비라온": {
+          "nickname": "담비라온",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "3792조 865억 2656만",
+          "combat_power_value": 379208652656,
+          "rank_in_guild": 18
+        },
+        "chaliebrown2": {
+          "nickname": "chaliebrown2",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "3308조 2623억 9390만",
+          "combat_power_value": 330826239390,
+          "rank_in_guild": 19
+        },
+        "모자왕": {
+          "nickname": "모자왕",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "3083조 4719억 419만",
+          "combat_power_value": 308347190419,
+          "rank_in_guild": 20
+        },
+        "채서운": {
+          "nickname": "채서운",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "3014조 6522억 9542만",
+          "combat_power_value": 301465229542,
+          "rank_in_guild": 21
+        },
+        "비니삼촌": {
+          "nickname": "비니삼촌",
+          "job_name": "바이퍼",
+          "level": 114,
+          "combat_power": "2854조 1504억 5303만",
+          "combat_power_value": 285415045303,
+          "rank_in_guild": 22
+        },
+        "용두심": {
+          "nickname": "용두심",
+          "job_name": "나이트워커",
+          "level": 113,
+          "combat_power": "2625조 1104억 4001만",
+          "combat_power_value": 262511044001,
+          "rank_in_guild": 23
+        },
+        "섭슬링거": {
+          "nickname": "섭슬링거",
+          "job_name": "바이퍼",
+          "level": 113,
+          "combat_power": "2467조 9220억 475만",
+          "combat_power_value": 246792200475,
+          "rank_in_guild": 24
+        },
+        "에오옹": {
+          "nickname": "에오옹",
+          "job_name": "비숍",
+          "level": 113,
+          "combat_power": "2420조 9418억 8797만",
+          "combat_power_value": 242094188797,
+          "rank_in_guild": 25
+        },
+        "라임쥬시": {
+          "nickname": "라임쥬시",
+          "job_name": "나이트로드",
+          "level": 111,
+          "combat_power": "1640조 1554억 8305만",
+          "combat_power_value": 164015548305,
+          "rank_in_guild": 26
+        },
+        "사럭": {
+          "nickname": "사럭",
+          "job_name": "",
+          "level": 111,
+          "combat_power": "1597조 3645억 1039만",
+          "combat_power_value": 159736451039,
+          "rank_in_guild": 27
+        },
+        "무극신사": {
+          "nickname": "무극신사",
+          "job_name": "바이퍼",
+          "level": 90,
+          "combat_power": "582억 1377만",
+          "combat_power_value": 5821377,
+          "rank_in_guild": 28
+        },
+        "믐메": {
+          "nickname": "믐메",
+          "job_name": "바이퍼",
+          "level": 58,
+          "combat_power": "1218만",
+          "combat_power_value": 1218,
+          "rank_in_guild": 29
+        }
+      },
+      "top10_keys": [
+        "규동입니다",
+        "트랜",
+        "미야고의빠루",
+        "임펄스",
+        "황만배",
+        "땀쟁이",
+        "더모",
+        "캡틴니니아",
+        "KR#VLM37OFIJV",
+        "이촌남"
+      ],
+      "job_counts": {
+        "비숍": 7,
+        "바이퍼": 13,
+        "미확인": 2,
+        "보우마스터": 3,
+        "나이트로드": 2,
+        "캡틴": 1,
+        "나이트워커": 1
+      }
+    }
+  },
+  "training_calibration_date": "2026-09-17",
+  "training_sample_date": null
+}
