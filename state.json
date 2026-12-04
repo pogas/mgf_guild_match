@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "약어",
-    "잼포즈",
-    "니달리신",
     "쾌감",
     "혜영",
     "맴매",
@@ -350,16 +347,36 @@
       "position": 43896,
       "retry_after": 0.0,
       "attempted_at": 1796404464.3165777
+    },
+    "약어": {
+      "nickname": "약어",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796428678.546843
+    },
+    "잼포즈": {
+      "nickname": "잼포즈",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796428680.3988528
+    },
+    "니달리신": {
+      "nickname": "니달리신",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796428682.7477117
     }
   },
-  "not_before": 1796405064.3165777,
+  "not_before": 1796429282.7477117,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796428676.3961568,
-    "nicknames": [
-      "약어",
-      "잼포즈",
-      "니달리신"
-    ]
-  }
+  "in_flight": null
 }
