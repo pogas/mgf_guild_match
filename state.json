@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "말레이히어로",
-    "부엉이형",
-    "국의",
     "꽃을든남자",
     "캣오랜턴",
     "걸음",
@@ -302,16 +299,36 @@
       "position": 43811,
       "retry_after": 0.0,
       "attempted_at": 1796303886.6817672
+    },
+    "말레이히어로": {
+      "nickname": "말레이히어로",
+      "status": "error",
+      "message": "HTTP 500: DB insert failed - check mgf_search_queue schema (requester_ip column may be missing)",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796372425.124241
+    },
+    "부엉이형": {
+      "nickname": "부엉이형",
+      "status": "error",
+      "message": "HTTP 500: DB insert failed - check mgf_search_queue schema (requester_ip column may be missing)",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796372426.7359016
+    },
+    "국의": {
+      "nickname": "국의",
+      "status": "error",
+      "message": "HTTP 500: DB insert failed - check mgf_search_queue schema (requester_ip column may be missing)",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796372428.4828749
     }
   },
-  "not_before": 1796304486.6817672,
+  "not_before": 1796373028.4828749,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796372422.8551621,
-    "nicknames": [
-      "말레이히어로",
-      "부엉이형",
-      "국의"
-    ]
-  }
+  "in_flight": null
 }
