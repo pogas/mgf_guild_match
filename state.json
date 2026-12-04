@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "꽃을든남자",
-    "캣오랜턴",
-    "걸음",
     "약어",
     "잼포즈",
     "니달리신",
@@ -326,16 +323,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796372428.4828749
+    },
+    "꽃을든남자": {
+      "nickname": "꽃을든남자",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330770",
+      "position": 43894,
+      "retry_after": 0.0,
+      "attempted_at": 1796404459.724827
+    },
+    "캣오랜턴": {
+      "nickname": "캣오랜턴",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330771",
+      "position": 43895,
+      "retry_after": 0.0,
+      "attempted_at": 1796404462.0078945
+    },
+    "걸음": {
+      "nickname": "걸음",
+      "status": "queued",
+      "message": "request enqueued (refresh not yet confirmed)",
+      "queue_id": "330772",
+      "position": 43896,
+      "retry_after": 0.0,
+      "attempted_at": 1796404464.3165777
     }
   },
-  "not_before": 1796373028.4828749,
+  "not_before": 1796405064.3165777,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796404456.612845,
-    "nicknames": [
-      "꽃을든남자",
-      "캣오랜턴",
-      "걸음"
-    ]
-  }
+  "in_flight": null
 }
