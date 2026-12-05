@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "망겜감별사",
-    "세아수호지호",
-    "족제비",
     "오곤",
     "큐샤프",
     "아이스꾸임",
@@ -422,16 +419,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796488505.7576187
+    },
+    "망겜감별사": {
+      "nickname": "망겜감별사",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796511009.4677377
+    },
+    "세아수호지호": {
+      "nickname": "세아수호지호",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796511011.322555
+    },
+    "족제비": {
+      "nickname": "족제비",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796511013.204645
     }
   },
-  "not_before": 1796489105.7576187,
+  "not_before": 1796511613.204645,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796511007.0152943,
-    "nicknames": [
-      "망겜감별사",
-      "세아수호지호",
-      "족제비"
-    ]
-  }
+  "in_flight": null
 }
