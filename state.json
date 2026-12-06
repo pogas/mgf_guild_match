@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-11-29",
   "pending": [
-    "쌉새",
-    "미쳤냥",
-    "폼피츠",
     "중천",
     "혜영인기도용"
   ],
@@ -494,16 +491,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796560837.810005
+    },
+    "쌉새": {
+      "nickname": "쌉새",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796590698.7533128
+    },
+    "미쳤냥": {
+      "nickname": "미쳤냥",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796590701.4592845
+    },
+    "폼피츠": {
+      "nickname": "폼피츠",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796590703.4215863
     }
   },
-  "not_before": 1796561437.810005,
+  "not_before": 1796591303.4215863,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796590696.149043,
-    "nicknames": [
-      "쌉새",
-      "미쳤냥",
-      "폼피츠"
-    ]
-  }
+  "in_flight": null
 }
