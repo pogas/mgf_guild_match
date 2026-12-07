@@ -1,10 +1,7 @@
 {
   "version": 1,
   "cycle_day": "2026-11-29",
-  "pending": [
-    "중천",
-    "혜영인기도용"
-  ],
+  "pending": [],
   "records": {
     "루넨": {
       "nickname": "루넨",
@@ -518,15 +515,27 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796590703.4215863
+    },
+    "중천": {
+      "nickname": "중천",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796610501.811265
+    },
+    "혜영인기도용": {
+      "nickname": "혜영인기도용",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796610503.6160524
     }
   },
-  "not_before": 1796591303.4215863,
+  "not_before": 1796611103.6160524,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796610499.9620028,
-    "nicknames": [
-      "중천",
-      "혜영인기도용"
-    ]
-  }
+  "in_flight": null
 }
