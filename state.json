@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-07",
   "pending": [
-    "뽀송히",
-    "정태준",
-    "컨덱",
     "좀치는형님",
     "호우기",
     "킹왕짱",
@@ -206,16 +203,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796865390.403653
+    },
+    "뽀송히": {
+      "nickname": "뽀송히",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796916501.3264422
+    },
+    "정태준": {
+      "nickname": "정태준",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796916503.1939468
+    },
+    "컨덱": {
+      "nickname": "컨덱",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1796916504.879061
     }
   },
-  "not_before": 1796865990.403653,
+  "not_before": 1796917104.879061,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1796916499.2522302,
-    "nicknames": [
-      "뽀송히",
-      "정태준",
-      "컨덱"
-    ]
-  }
+  "in_flight": null
 }
