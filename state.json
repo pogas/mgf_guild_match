@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-07",
   "pending": [
-    "팡대지",
-    "데졍",
-    "아르미느",
     "돈스",
     "바위게조림",
     "국의",
@@ -278,16 +275,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797037674.7032554
+    },
+    "팡대지": {
+      "nickname": "팡대지",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797089974.1346424
+    },
+    "데졍": {
+      "nickname": "데졍",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797089975.8799298
+    },
+    "아르미느": {
+      "nickname": "아르미느",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797089977.6664312
     }
   },
-  "not_before": 1797038274.7032554,
+  "not_before": 1797090577.6664312,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797089972.1292202,
-    "nicknames": [
-      "팡대지",
-      "데졍",
-      "아르미느"
-    ]
-  }
+  "in_flight": null
 }
