@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-07",
   "pending": [
-    "솔인",
-    "중천",
-    "버드텐",
     "팡대지",
     "데졍",
     "아르미느",
@@ -254,16 +251,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1796975247.2399156
+    },
+    "솔인": {
+      "nickname": "솔인",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797037670.8188162
+    },
+    "중천": {
+      "nickname": "중천",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797037672.7648962
+    },
+    "버드텐": {
+      "nickname": "버드텐",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797037674.7032554
     }
   },
-  "not_before": 1796975847.2399156,
+  "not_before": 1797038274.7032554,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797037668.5227048,
-    "nicknames": [
-      "솔인",
-      "중천",
-      "버드텐"
-    ]
-  }
+  "in_flight": null
 }
