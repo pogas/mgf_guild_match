@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "지지유아",
-    "흑두부",
-    "서포터즈",
     "뻥뻥",
     "KR#TAKIN9CP37",
     "자유이용껀",
@@ -86,16 +83,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797537508.811324
+    },
+    "지지유아": {
+      "nickname": "지지유아",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797550465.1613135
+    },
+    "흑두부": {
+      "nickname": "흑두부",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797550467.0843902
+    },
+    "서포터즈": {
+      "nickname": "서포터즈",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797550468.875074
     }
   },
-  "not_before": 1797538108.811324,
+  "not_before": 1797551068.875074,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797550462.8742375,
-    "nicknames": [
-      "지지유아",
-      "흑두부",
-      "서포터즈"
-    ]
-  }
+  "in_flight": null
 }
