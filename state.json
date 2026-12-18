@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "박준우2",
-    "웅도환",
-    "민들레꽃",
     "우후",
     "비스밤",
     "폼피츠",
@@ -158,16 +155,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797583988.264586
+    },
+    "박준우2": {
+      "nickname": "박준우2",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797608175.144469
+    },
+    "웅도환": {
+      "nickname": "웅도환",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797608177.079483
+    },
+    "민들레꽃": {
+      "nickname": "민들레꽃",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797608179.0204184
     }
   },
-  "not_before": 1797584588.264586,
+  "not_before": 1797608779.0204184,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797608172.6198027,
-    "nicknames": [
-      "박준우2",
-      "웅도환",
-      "민들레꽃"
-    ]
-  }
+  "in_flight": null
 }
