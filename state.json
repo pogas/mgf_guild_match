@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "뻥뻥",
-    "KR#TAKIN9CP37",
-    "자유이용껀",
     "야가다",
     "불보독지",
     "따띠뚜",
@@ -110,16 +107,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797550468.875074
+    },
+    "뻥뻥": {
+      "nickname": "뻥뻥",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797561783.5502434
+    },
+    "KR#TAKIN9CP37": {
+      "nickname": "KR#TAKIN9CP37",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797561785.6848068
+    },
+    "자유이용껀": {
+      "nickname": "자유이용껀",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797561787.61985
     }
   },
-  "not_before": 1797551068.875074,
+  "not_before": 1797562387.61985,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797561781.1042743,
-    "nicknames": [
-      "뻥뻥",
-      "KR#TAKIN9CP37",
-      "자유이용껀"
-    ]
-  }
+  "in_flight": null
 }
