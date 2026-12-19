@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "돈스",
-    "바위게조림",
-    "국의",
     "말레이히어로",
     "부엉이형",
     "약어",
@@ -302,16 +299,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797706486.483336
+    },
+    "돈스": {
+      "nickname": "돈스",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797717372.8312757
+    },
+    "바위게조림": {
+      "nickname": "바위게조림",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797717375.1905696
+    },
+    "국의": {
+      "nickname": "국의",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797717377.1112907
     }
   },
-  "not_before": 1797707086.483336,
+  "not_before": 1797717977.1112907,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797717370.580703,
-    "nicknames": [
-      "돈스",
-      "바위게조림",
-      "국의"
-    ]
-  }
+  "in_flight": null
 }
