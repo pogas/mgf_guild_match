@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "할룽",
-    "프리프리",
-    "망겜감별사",
     "세아수호지호",
     "족제비",
     "오곤",
@@ -422,16 +419,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797783203.713702
+    },
+    "할룽": {
+      "nickname": "할룽",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797797399.8646054
+    },
+    "프리프리": {
+      "nickname": "프리프리",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797797401.8960536
+    },
+    "망겜감별사": {
+      "nickname": "망겜감별사",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797797403.747624
     }
   },
-  "not_before": 1797783803.713702,
+  "not_before": 1797798003.747624,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797797397.975619,
-    "nicknames": [
-      "할룽",
-      "프리프리",
-      "망겜감별사"
-    ]
-  }
+  "in_flight": null
 }
