@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-18",
   "pending": [
-    "큐샤프",
-    "슬흥민",
-    "호날두",
     "미쳤냥",
     "혜영인기도용"
   ],
@@ -494,16 +491,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797821014.2505517
+    },
+    "큐샤프": {
+      "nickname": "큐샤프",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797846384.4717262
+    },
+    "슬흥민": {
+      "nickname": "슬흥민",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797846386.333148
+    },
+    "호날두": {
+      "nickname": "호날두",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797846388.1972232
     }
   },
-  "not_before": 1797821614.2505517,
+  "not_before": 1797846988.1972232,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797846382.3396566,
-    "nicknames": [
-      "큐샤프",
-      "슬흥민",
-      "호날두"
-    ]
-  }
+  "in_flight": null
 }
