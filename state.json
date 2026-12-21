@@ -1,10 +1,7 @@
 {
   "version": 1,
   "cycle_day": "2026-12-18",
-  "pending": [
-    "미쳤냥",
-    "혜영인기도용"
-  ],
+  "pending": [],
   "records": {
     "루넨": {
       "nickname": "루넨",
@@ -518,15 +515,27 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1797846388.1972232
+    },
+    "미쳤냥": {
+      "nickname": "미쳤냥",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797881584.6448157
+    },
+    "혜영인기도용": {
+      "nickname": "혜영인기도용",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797881586.208229
     }
   },
-  "not_before": 1797846988.1972232,
+  "not_before": 1797882186.208229,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797881582.6880996,
-    "nicknames": [
-      "미쳤냥",
-      "혜영인기도용"
-    ]
-  }
+  "in_flight": null
 }
