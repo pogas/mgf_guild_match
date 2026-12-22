@@ -1,541 +1,76 @@
 {
   "version": 1,
-  "cycle_day": "2026-12-18",
-  "pending": [],
-  "records": {
-    "루넨": {
-      "nickname": "루넨",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797537505.1248646
-    },
-    "엘라임": {
-      "nickname": "엘라임",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797537506.96895
-    },
-    "굴러가는일상": {
-      "nickname": "굴러가는일상",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797537508.811324
-    },
-    "지지유아": {
-      "nickname": "지지유아",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797550465.1613135
-    },
-    "흑두부": {
-      "nickname": "흑두부",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797550467.0843902
-    },
-    "서포터즈": {
-      "nickname": "서포터즈",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797550468.875074
-    },
-    "뻥뻥": {
-      "nickname": "뻥뻥",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797561783.5502434
-    },
-    "KR#TAKIN9CP37": {
-      "nickname": "KR#TAKIN9CP37",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797561785.6848068
-    },
-    "자유이용껀": {
-      "nickname": "자유이용껀",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797561787.61985
-    },
-    "야가다": {
-      "nickname": "야가다",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797583985.1306663
-    },
-    "불보독지": {
-      "nickname": "불보독지",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797583986.6979952
-    },
-    "따띠뚜": {
-      "nickname": "따띠뚜",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797583988.264586
-    },
-    "박준우2": {
-      "nickname": "박준우2",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797608175.144469
-    },
-    "웅도환": {
-      "nickname": "웅도환",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797608177.079483
-    },
-    "민들레꽃": {
-      "nickname": "민들레꽃",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797608179.0204184
-    },
-    "우후": {
-      "nickname": "우후",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797637132.496808
-    },
-    "비스밤": {
-      "nickname": "비스밤",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797637134.0868745
-    },
-    "폼피츠": {
-      "nickname": "폼피츠",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797637135.665487
-    },
-    "뽀송히": {
-      "nickname": "뽀송히",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797648221.7632208
-    },
-    "정태준": {
-      "nickname": "정태준",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797648223.3330462
-    },
-    "컨덱": {
-      "nickname": "컨덱",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797648224.8987668
-    },
-    "좀치는형님": {
-      "nickname": "좀치는형님",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797669657.6110992
-    },
-    "호우기": {
-      "nickname": "호우기",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797669659.513227
-    },
-    "킹왕짱": {
-      "nickname": "킹왕짱",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797669661.3859215
-    },
-    "솔인": {
-      "nickname": "솔인",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797691436.251547
-    },
-    "중천": {
-      "nickname": "중천",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797691438.0395296
-    },
-    "버드텐": {
-      "nickname": "버드텐",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797691439.774521
-    },
-    "팡대지": {
-      "nickname": "팡대지",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797706482.9469056
-    },
-    "데졍": {
-      "nickname": "데졍",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797706484.6931973
-    },
-    "아르미느": {
-      "nickname": "아르미느",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797706486.483336
-    },
-    "돈스": {
-      "nickname": "돈스",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797717372.8312757
-    },
-    "바위게조림": {
-      "nickname": "바위게조림",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797717375.1905696
-    },
-    "국의": {
-      "nickname": "국의",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797717377.1112907
-    },
-    "말레이히어로": {
-      "nickname": "말레이히어로",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797727225.0585732
-    },
-    "부엉이형": {
-      "nickname": "부엉이형",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797727226.9381151
-    },
-    "약어": {
-      "nickname": "약어",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797727228.7643116
-    },
-    "캣오랜턴": {
-      "nickname": "캣오랜턴",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797745376.0789173
-    },
-    "꽃을든남자": {
-      "nickname": "꽃을든남자",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797745377.8742805
-    },
-    "잼포즈": {
-      "nickname": "잼포즈",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797745379.4776287
-    },
-    "걸음": {
-      "nickname": "걸음",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797765252.1162252
-    },
-    "니달리신": {
-      "nickname": "니달리신",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797765253.905186
-    },
-    "쾌감": {
-      "nickname": "쾌감",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797765255.6928859
-    },
-    "혜영": {
-      "nickname": "혜영",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797783199.966171
-    },
-    "맴매": {
-      "nickname": "맴매",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797783201.8534234
-    },
-    "메키용": {
-      "nickname": "메키용",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797783203.713702
-    },
-    "할룽": {
-      "nickname": "할룽",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797797399.8646054
-    },
-    "프리프리": {
-      "nickname": "프리프리",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797797401.8960536
-    },
-    "망겜감별사": {
-      "nickname": "망겜감별사",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797797403.747624
-    },
-    "세아수호지호": {
-      "nickname": "세아수호지호",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797810113.3579752
-    },
-    "족제비": {
-      "nickname": "족제비",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797810114.9274325
-    },
-    "오곤": {
-      "nickname": "오곤",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797810116.4934425
-    },
-    "아이스꾸임": {
-      "nickname": "아이스꾸임",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797821010.8107502
-    },
-    "예원냥": {
-      "nickname": "예원냥",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797821012.5320604
-    },
-    "쌉새": {
-      "nickname": "쌉새",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797821014.2505517
-    },
-    "큐샤프": {
-      "nickname": "큐샤프",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797846384.4717262
-    },
-    "슬흥민": {
-      "nickname": "슬흥민",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797846386.333148
-    },
-    "호날두": {
-      "nickname": "호날두",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797846388.1972232
-    },
-    "미쳤냥": {
-      "nickname": "미쳤냥",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797881584.6448157
-    },
-    "혜영인기도용": {
-      "nickname": "혜영인기도용",
-      "status": "error",
-      "message": "HTTP 403: invalid JSON response",
-      "queue_id": "",
-      "position": null,
-      "retry_after": 0.0,
-      "attempted_at": 1797881586.208229
-    }
-  },
+  "cycle_day": "2026-12-22",
+  "pending": [
+    "루넨",
+    "엘라임",
+    "굴러가는일상",
+    "지지유아",
+    "흑두부",
+    "서포터즈",
+    "뻥뻥",
+    "KR#TAKIN9CP37",
+    "자유이용껀",
+    "야가다",
+    "불보독지",
+    "따띠뚜",
+    "박준우2",
+    "웅도환",
+    "민들레꽃",
+    "우후",
+    "비스밤",
+    "폼피츠",
+    "뽀송히",
+    "정태준",
+    "컨덱",
+    "좀치는형님",
+    "호우기",
+    "킹왕짱",
+    "솔인",
+    "중천",
+    "버드텐",
+    "팡대지",
+    "데졍",
+    "아르미느",
+    "돈스",
+    "바위게조림",
+    "국의",
+    "말레이히어로",
+    "부엉이형",
+    "약어",
+    "캣오랜턴",
+    "꽃을든남자",
+    "잼포즈",
+    "걸음",
+    "니달리신",
+    "쾌감",
+    "혜영",
+    "맴매",
+    "메키용",
+    "할룽",
+    "프리프리",
+    "망겜감별사",
+    "세아수호지호",
+    "족제비",
+    "오곤",
+    "아이스꾸임",
+    "예원냥",
+    "쌉새",
+    "큐샤프",
+    "슬흥민",
+    "호날두",
+    "미쳤냥",
+    "혜영인기도용"
+  ],
+  "records": {},
   "not_before": 1797882186.208229,
   "rate_limit_streak": 0,
-  "in_flight": null
+  "in_flight": {
+    "started_at": 1797904251.8698993,
+    "nicknames": [
+      "루넨",
+      "엘라임",
+      "굴러가는일상"
+    ]
+  }
 }
