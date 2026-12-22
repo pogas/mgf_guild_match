@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-22",
   "pending": [
-    "루넨",
-    "엘라임",
-    "굴러가는일상",
     "지지유아",
     "흑두부",
     "서포터즈",
@@ -62,15 +59,36 @@
     "미쳤냥",
     "혜영인기도용"
   ],
-  "records": {},
-  "not_before": 1797882186.208229,
+  "records": {
+    "루넨": {
+      "nickname": "루넨",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797904253.7605524
+    },
+    "엘라임": {
+      "nickname": "엘라임",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797904255.4595041
+    },
+    "굴러가는일상": {
+      "nickname": "굴러가는일상",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1797904257.218377
+    }
+  },
+  "not_before": 1797904857.218377,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1797904251.8698993,
-    "nicknames": [
-      "루넨",
-      "엘라임",
-      "굴러가는일상"
-    ]
-  }
+  "in_flight": null
 }
