@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-22",
   "pending": [
-    "말레이히어로",
-    "부엉이형",
-    "약어",
     "캣오랜턴",
     "꽃을든남자",
     "잼포즈",
@@ -326,16 +323,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798124743.5271513
+    },
+    "말레이히어로": {
+      "nickname": "말레이히어로",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798144651.8531055
+    },
+    "부엉이형": {
+      "nickname": "부엉이형",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798144653.7018414
+    },
+    "약어": {
+      "nickname": "약어",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798144655.36397
     }
   },
-  "not_before": 1798125343.5271513,
+  "not_before": 1798145255.36397,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798144649.8263953,
-    "nicknames": [
-      "말레이히어로",
-      "부엉이형",
-      "약어"
-    ]
-  }
+  "in_flight": null
 }
