@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-22",
   "pending": [
-    "캣오랜턴",
-    "꽃을든남자",
-    "잼포즈",
     "걸음",
     "니달리신",
     "쾌감",
@@ -350,16 +347,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798144655.36397
+    },
+    "캣오랜턴": {
+      "nickname": "캣오랜턴",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798159960.373561
+    },
+    "꽃을든남자": {
+      "nickname": "꽃을든남자",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798159962.2380795
+    },
+    "잼포즈": {
+      "nickname": "잼포즈",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798159964.109418
     }
   },
-  "not_before": 1798145255.36397,
+  "not_before": 1798160564.109418,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798159958.40094,
-    "nicknames": [
-      "캣오랜턴",
-      "꽃을든남자",
-      "잼포즈"
-    ]
-  }
+  "in_flight": null
 }
