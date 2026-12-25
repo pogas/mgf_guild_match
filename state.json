@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-22",
   "pending": [
-    "걸음",
-    "니달리신",
-    "쾌감",
     "혜영",
     "맴매",
     "메키용",
@@ -374,16 +371,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798159964.109418
+    },
+    "걸음": {
+      "nickname": "걸음",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798183388.5140102
+    },
+    "니달리신": {
+      "nickname": "니달리신",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798183390.396548
+    },
+    "쾌감": {
+      "nickname": "쾌감",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798183392.1487603
     }
   },
-  "not_before": 1798160564.109418,
+  "not_before": 1798183992.1487603,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798183386.0618877,
-    "nicknames": [
-      "걸음",
-      "니달리신",
-      "쾌감"
-    ]
-  }
+  "in_flight": null
 }
