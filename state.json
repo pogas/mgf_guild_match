@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-27",
   "pending": [
-    "야가다",
-    "불보독지",
-    "따띠뚜",
     "박준우2",
     "웅도환",
     "민들레꽃",
@@ -134,16 +131,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798357902.6507084
+    },
+    "야가다": {
+      "nickname": "야가다",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798383715.0784671
+    },
+    "불보독지": {
+      "nickname": "불보독지",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798383716.922032
+    },
+    "따띠뚜": {
+      "nickname": "따띠뚜",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798383718.7451873
     }
   },
-  "not_before": 1798358502.6507084,
+  "not_before": 1798384318.7451873,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798383712.7066972,
-    "nicknames": [
-      "야가다",
-      "불보독지",
-      "따띠뚜"
-    ]
-  }
+  "in_flight": null
 }
