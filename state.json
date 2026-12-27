@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-27",
   "pending": [
-    "우후",
-    "비스밤",
-    "폼피츠",
     "뽀송히",
     "정태준",
     "컨덱",
@@ -182,16 +179,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798400389.6036024
+    },
+    "우후": {
+      "nickname": "우후",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798413522.1338928
+    },
+    "비스밤": {
+      "nickname": "비스밤",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798413523.992467
+    },
+    "폼피츠": {
+      "nickname": "폼피츠",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798413525.8633602
     }
   },
-  "not_before": 1798400989.6036024,
+  "not_before": 1798414125.8633602,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798413519.735503,
-    "nicknames": [
-      "우후",
-      "비스밤",
-      "폼피츠"
-    ]
-  }
+  "in_flight": null
 }
