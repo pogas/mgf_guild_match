@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2026-12-27",
   "pending": [
-    "좀치는형님",
-    "호우기",
-    "킹왕짱",
     "솔인",
     "중천",
     "버드텐",
@@ -230,16 +227,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798427071.1650205
+    },
+    "좀치는형님": {
+      "nickname": "좀치는형님",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798456513.7032647
+    },
+    "호우기": {
+      "nickname": "호우기",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798456515.6379187
+    },
+    "킹왕짱": {
+      "nickname": "킹왕짱",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798456517.574399
     }
   },
-  "not_before": 1798427671.1650205,
+  "not_before": 1798457117.574399,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798456511.640938,
-    "nicknames": [
-      "좀치는형님",
-      "호우기",
-      "킹왕짱"
-    ]
-  }
+  "in_flight": null
 }
