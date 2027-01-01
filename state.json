@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2027-01-01",
   "pending": [
-    "지지유아",
-    "서포터즈",
-    "따띠뚜",
     "박준우2",
     "웅도환",
     "민들레꽃",
@@ -90,16 +87,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798775989.6600053
+    },
+    "지지유아": {
+      "nickname": "지지유아",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798807215.2758675
+    },
+    "서포터즈": {
+      "nickname": "서포터즈",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798807216.8316824
+    },
+    "따띠뚜": {
+      "nickname": "따띠뚜",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798807218.3869832
     }
   },
-  "not_before": 1798776589.6600053,
+  "not_before": 1798807818.3869832,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798807213.2703207,
-    "nicknames": [
-      "지지유아",
-      "서포터즈",
-      "따띠뚜"
-    ]
-  }
+  "in_flight": null
 }
