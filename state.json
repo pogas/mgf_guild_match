@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2027-01-01",
   "pending": [
-    "바위게조림",
-    "국의",
-    "말레이히어로",
     "약어",
     "캣오랜턴",
     "꽃을든남자",
@@ -186,16 +183,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798878614.553551
+    },
+    "바위게조림": {
+      "nickname": "바위게조림",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798904863.314264
+    },
+    "국의": {
+      "nickname": "국의",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798904865.3690512
+    },
+    "말레이히어로": {
+      "nickname": "말레이히어로",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798904867.9546542
     }
   },
-  "not_before": 1798879214.553551,
+  "not_before": 1798905467.9546542,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798904861.0821354,
-    "nicknames": [
-      "바위게조림",
-      "국의",
-      "말레이히어로"
-    ]
-  }
+  "in_flight": null
 }
