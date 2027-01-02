@@ -2,9 +2,6 @@
   "version": 1,
   "cycle_day": "2027-01-01",
   "pending": [
-    "솔인",
-    "데졍",
-    "돈스",
     "바위게조림",
     "국의",
     "말레이히어로",
@@ -162,16 +159,36 @@
       "position": null,
       "retry_after": 0.0,
       "attempted_at": 1798853847.9298468
+    },
+    "솔인": {
+      "nickname": "솔인",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798878610.9709485
+    },
+    "데졍": {
+      "nickname": "데졍",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798878612.8691468
+    },
+    "돈스": {
+      "nickname": "돈스",
+      "status": "error",
+      "message": "HTTP 403: invalid JSON response",
+      "queue_id": "",
+      "position": null,
+      "retry_after": 0.0,
+      "attempted_at": 1798878614.553551
     }
   },
-  "not_before": 1798854447.9298468,
+  "not_before": 1798879214.553551,
   "rate_limit_streak": 0,
-  "in_flight": {
-    "started_at": 1798878609.1280754,
-    "nicknames": [
-      "솔인",
-      "데졍",
-      "돈스"
-    ]
-  }
+  "in_flight": null
 }
